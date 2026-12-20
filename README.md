@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-21 00:00:37 (KST)**
+> 마지막 업데이트: **2026-12-21 00:17:18 (KST)**
+
+## 🕒 2026-12-21 00:17:18
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 이병태 | 1000+ | 12-20 23:00 | [이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”](https://www.munhwa.com/article/11639903) |
+| 2 | 🆕 | 피의자 | 1000+ | 12-20 23:00 | [특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피…](https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549) |
+| 3 | 🆕 | dk | 100+ | 12-20 22:50 | [Sonia Gandhi is like a ‘Rajm…](https://www.thehindu.com/news/national/karnataka/sonia-gandhi-is-like-a-rajmata-harassment-of-such-a-leader-does-not-befit-democracy-says-karnataka-chief-minister-dk-shivakumar/article71838001.ece) |
+| 4 | ▼3 | 맨유 아스날 | 100+ | 12-20 22:40 | ["맨유가 강등당할 것 같냐고? NO" 19위 추락한…](https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/) |
+| 5 | ▼3 | 브라이턴 대 입스위치 | 1000+ | 12-20 22:20 | [Brighton & Hove Albion vs Ip…](https://www.bbc.com/sport/football/live/c6m2ld1481k7t) |
+| 6 | ▼3 | 레이더 | 200+ | 12-20 22:20 | [中 견제하는 日, 1250km 밖 외딴섬에 레이더 …](https://www.donga.com/news/Inter/article/all/20261220/135232567/1) |
+| 7 | ▼3 | 파리바게뜨 | 200+ | 12-20 22:20 | [파리바게뜨, 19일 전 품목 10% 할인…20일엔 …](https://www.koreadaily.com/article/20261219080031449) |
+| 8 | ▼3 | 선덜랜드 대 크리스털 팰리스 | 2000+ | 12-20 22:10 | [토트넘 출신 작심 발언, 프리미어리그 향해 정면 항…](https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881) |
+| 9 | ▼3 | 노팅엄 포레스트 대 에버턴 | 1000+ | 12-20 22:10 | [노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 …](https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the) |
+| 10 | ▼3 | 배달 | 500+ | 12-20 22:10 | [배달 오토바이 막아선 ‘천룡인 아파트’···5년째 …](https://www.khan.co.kr/article/202612201519001) |
 
 ## 🕒 2026-12-21 00:00:37
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
