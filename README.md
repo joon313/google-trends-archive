@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-21 00:17:18 (KST)**
+> 마지막 업데이트: **2026-12-21 04:22:04 (KST)**
+
+## 🕒 2026-12-21 04:22:04
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | pl | 200+ | 12-21 02:20 | [Leśnicy alarmują, może dojść…](https://zielona.interia.pl/program-czysta-polska/video-lesnicy-alarmuja-moze-dojsc-do-tragedii-polacy-podchodza-za,nId,23590904) |
+| 2 | 🆕 | 숲 | 500+ | 12-21 01:50 | [숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다](https://www.vegannews.co.kr/news/article.html?no=426630) |
+| 3 | 🆕 | อาร์เซนอล พบ แมนยู | 200+ | 12-21 01:40 | [LIVE ดูบอลสด อาร์เซนอล พบ แม…](https://www.thairath.co.th/sport/eurofootball/premierleague/2976999) |
+| 4 | 🆕 | arsenal đấu với man utd | 200+ | 12-21 01:40 | [Đối thủ cạnh tranh của MU th…](https://znews.vn/doi-thu-canh-tranh-cua-mu-thua-tham-post1704541.html) |
+| 5 | 🆕 | al-nassr vs al kholood | 200+ | 12-21 01:40 | [Licensable picture: Bundesli…](https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxRlNHNjM) |
+| 6 | 🆕 | 우니온 베를린 대 호펜하임 | 500+ | 12-21 01:30 | [우니온 베를린, 호펜하임에 1-5 완패…정우영 선발…](https://news.jkn.co.kr/post/1181671) |
+| 7 | 🆕 | celta vs atlético | 100+ | 12-21 01:00 | [El calendario de los próximo…](https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-atletico-de-madrid-tras-vencer-2-0-al-celta) |
+| 8 | 🆕 | 대진연 | 100+ | 12-21 00:50 | [캠퍼스 난입한 유튜버·외부단체…대학생들 "정쟁의 도…](https://www.yna.co.kr/view/AKR20261219038900004) |
+| 9 | 🆕 | arsenal vs man utd | 1000+ | 12-21 00:40 | [Arsenal vs Manchester United…](https://www.bbc.com/sport/football/live/c5j9mkye87kkt) |
+| 10 | 🆕 | 알나스르 대 알콜루드 클럽 | 1000+ | 12-21 00:40 | [Licensable picture: Besiktas…](https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI) |
 
 ## 🕒 2026-12-21 00:17:18
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
