@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-23 09:11:38 (KST)**
+> 마지막 업데이트: **2026-12-23 15:03:37 (KST)**
+
+## 🕒 2026-12-23 15:03:37
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | warriors vs mavericks | 100+ | 12-23 14:00 | [MMBets Game of the Week: Can…](https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64777/dallas-mavericks-at-golden-state-warriors-fanduel-betting-preview-december-22-flagg-curry) |
+| 2 | 🆕 | 김용빈 | 500+ | 12-23 13:50 | [7세 최연소부터 설운도 아들까지 올하트 9명 폭발……](https://www.jemin.com/news/articleView.html?idxno=854358) |
+| 3 | 🆕 | 충남혁신도시 | 1000+ | 12-23 13:40 | [충남지사 "공공기관 12곳 이전 환영…종합 지원계획…](https://www.yna.co.kr/view/AKR20261223077300063) |
+| 4 | 🆕 | 요나단 페라 자 | 2000+ | 12-23 13:30 | [프로야구 한화, 'WBC 한국전 홈런' 페어차일드 …](https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html) |
+| 5 | 🆕 | 김주원 | 2000+ | 12-23 13:20 | [프로야구 NC, 김주원과 10년 310억원 역대 최…](https://www.yna.co.kr/view/AKR20261223100900007) |
+| 6 | 🆕 | 경남신문 | 200+ | 12-23 13:20 | [2차 공공기관 이전 6곳 불과 경남 "전혀 예상 못…](https://www.yna.co.kr/view/AKR20261223084100052) |
+| 7 | 🆕 | 에어서울 | 200+ | 12-23 13:20 | [[단독] 객실 승무원이 실수로 승객 노트북 파손…에…](https://m.ekn.kr/view.php?key=20261222029136404) |
+| 8 | 🆕 | 범죄 | 200+ | 12-23 13:10 | [섬유유연제·도자기에 마약을‥중수청 마약사범 16명 …](https://imnews.imbc.com/news/2026/society/article/10002607_36918.html) |
+| 9 | 🆕 | 안경 | 1000+ | 12-23 12:50 | [AI 안경 쓰고 국가자격시험 7차례 부정행위…30대…](https://www.donga.com/news/Society/article/all/20261223/135253340/2) |
+| 10 | 🆕 | 전남대 | 10000+ | 12-23 12:40 | [서울대·서강대도 탄핵규탄 결의‥오늘 총궐기대회](https://imnews.imbc.com/replay/2026/nw1200/article/10002615_36967.html) |
 
 ## 🕒 2026-12-23 09:11:38
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
