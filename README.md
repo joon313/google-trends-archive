@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-23 22:48:39 (KST)**
+> 마지막 업데이트: **2026-12-24 04:47:20 (KST)**
+
+## 🕒 2026-12-24 04:47:20
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 알나스르 | 200+ | 12-24 03:20 | ['호날두 통산 992골' 알나스르, 알아흘리 3-1…](https://www.jemin.com/news/articleView.html?idxno=854694) |
+| 2 | 🆕 | al nassr | 500+ | 12-24 01:10 | [Licensable picture: Logo of …](https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFXOElOUg) |
+| 3 | 🆕 | 국가보안법 폐지 | 200+ | 12-24 01:10 | - |
+| 4 | 🆕 | 알아흘리 사우디 대 알나스르 | 2000+ | 12-24 00:30 | [[Final]#@Saudi Super Cup: Al…](https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2203677) |
+| 5 | 🆕 | 이언주 | 200+ | 12-24 00:20 | [김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유…](https://www.sisain.co.kr/news/articleView.html?idxno=59018) |
+| 6 | 🆕 | 연세대 | 100+ | 12-24 00:20 | [[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준…](https://www.segye.com/newsView/20261223516523) |
+| 7 | 🆕 | 심형탁 | 200+ | 12-23 23:50 | [심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성…](https://www.donga.com/news/Culture/article/all/20261224/135259692/1) |
+| 8 | 🆕 | 김희애 | 200+ | 12-23 23:40 | [김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디…](https://sports.donga.com/ent/article/all/20261223/135253247/1) |
+| 9 | 🆕 | 제주대 학생회장 | 1000+ | 12-23 22:50 | [제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 …](https://www.jejusori.net/news/articleView.html?idxno=509604) |
+| 10 | 🆕 | 항공 승무원 | 100+ | 12-23 22:50 | - |
 
 ## 🕒 2026-12-23 22:48:39
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
