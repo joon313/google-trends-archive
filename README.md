@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-24 04:47:20 (KST)**
+> 마지막 업데이트: **2026-12-24 08:57:40 (KST)**
+
+## 🕒 2026-12-24 08:57:40
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 산타 | 1000+ | 12-24 07:50 | [[손바닥 경제] 주식시장에도 산타 선물이](https://www.busan.com/view/busan/view.php?code=2026122318254312962) |
+| 2 | 🆕 | 이재근 | 100+ | 12-24 07:40 | [KB국민은행, 시가 4배에 인니 은행 지분 매입할 …](https://contents.premium.naver.com/newsfield/newsfieldpremium/contents/261223082748936qm) |
+| 3 | 🆕 | 포스코 | 100+ | 12-24 07:40 | [포스코, 중소기업과 상생 강화…8년간 협력기금 14…](https://www.yna.co.kr/view/AKR20261223159500053) |
+| 4 | 🆕 | 홍윤화 | 500+ | 12-24 07:30 | [‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차…](https://www.donga.com/news/Culture/article/all/20261224/135259683/1) |
+| 5 | 🆕 | s&p 500 | 200+ | 12-24 07:30 | [Trump Warns Semiconductor Ex…](https://news.sbs.co.kr/english/article.do?news_id=N1008907690) |
+| 6 | 🆕 | 암호화폐 | 200+ | 12-24 07:30 | [UAE 실세, 트럼프 가상화폐 사업서 철수…美민주 …](https://www.yna.co.kr/view/AKR20261224002900072) |
+| 7 | 🆕 | 대한민국의 교육부 장관 | 100+ | 12-24 07:30 | [하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인…](https://news.unn.net/news/articleView.html?idxno=603053) |
+| 8 | 🆕 | vix | 500+ | 12-24 07:10 | [VIX Closes 9.63% Lower at 15…](https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245) |
+| 9 | 🆕 | 나스닥 100 | 500+ | 12-24 07:10 | [제프리스, 앤트로픽 '최선호주' 재확인…주가 10%…](https://news.einfomax.co.kr/news/articleView.html?idxno=4451127) |
+| 10 | 🆕 | nvda | 200+ | 12-24 07:00 | ['I Remain Long-Term Bearish …](https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/) |
 
 ## 🕒 2026-12-24 04:47:20
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
