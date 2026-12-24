@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-24 14:43:10 (KST)**
+> 마지막 업데이트: **2026-12-24 21:50:00 (KST)**
+
+## 🕒 2026-12-24 21:50:00
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 해리포터 | 100+ | 12-24 20:40 | [CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행](https://corp.oliveyoung.com/ko/newsroom/press/429) |
+| 2 | 🆕 | cuaca besok | 200+ | 12-24 20:40 | [Hujan Ringan Mendominasi Sum…](https://momsmoney.kontan.co.id/news/hujan-ringan-mendominasi-sumatera-barat-saat-natal-ini-prediksi-cuaca-besok-2512) |
+| 3 | 🆕 | 이재용 | 1000+ | 12-24 20:30 | [자사주 매입 100조면 뭐하나…38조는 삼전닉스 직…](https://www.edaily.co.kr/News/Read?newsId=05054486645681472&mediaCodeNo=257) |
+| 4 | 🆕 | 김재환 | 500+ | 12-24 20:30 | [두산 비FA '역대 최고액'‥곽빈, 내년 연봉 10…](https://imnews.imbc.com/replay/2026/nwdesk/article/10003078_37004.html) |
+| 5 | 🆕 | 김민 | 200+ | 12-24 19:40 | [산불 뛰어든 근육질 배우, 올해 ‘제야의 종’ 울린…](https://www.munhwa.com/article/11641189) |
+| 6 | 🆕 | 농업협동조합 | 500+ | 12-24 19:30 | [세종 이전 대상 오른 예보 노조, 예보위 찾아 "철…](https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html) |
+| 7 | 🆕 | 박성광 | 200+ | 12-24 19:30 | [박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에…](https://www.donga.com/news/Culture/article/all/20261224/135259701/1) |
+| 8 | 🆕 | 강남구 | 200+ | 12-24 19:30 | [서울 아파트값 4주 연속 하락…0.11% 내려 3년…](https://www.jemin.com/news/articleView.html?idxno=854923) |
+| 9 | 🆕 | 수원 kt 대 안양 정관장 | 500+ | 12-24 19:10 | [정관장, kt 제물로 3연패 탈출하고 단독 선두 탈…](https://www.yna.co.kr/view/AKR20261224172600007) |
+| 10 | 🆕 | 김태규 | 100+ | 12-24 19:10 | [극한대치에 멈춘 국회‥'청년고용' 등 민생법 폐기 …](https://imnews.imbc.com/replay/2026/nwdesk/article/10003058_37004.html) |
 
 ## 🕒 2026-12-24 14:43:10
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
