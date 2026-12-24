@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-24 08:57:40 (KST)**
+> 마지막 업데이트: **2026-12-24 14:43:10 (KST)**
+
+## 🕒 2026-12-24 14:43:10
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 신현 송 | 200+ | 12-24 13:30 | ["제일 잘한 신현송 왜 찍혔나"…한은 '세종행'에 …](https://www.hankyung.com/article/202612238532i) |
+| 2 | 🆕 | 풍자 | 200+ | 12-24 13:20 | [‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 …](https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/) |
+| 3 | 🆕 | сеул | 100+ | 12-24 13:20 | [Сеул — Самсунг: прогнозы 25 …](https://stavka.tv/matches/basketball/25-12-2026-seoul-sk-knights-samsung-thunders) |
+| 4 | 🆕 | 공무원노동조합연맹 | 2000+ | 12-24 13:20 | [국책은행은 남기고 공제회는 시행령 고쳐 전북으로…민…](https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380072.html) |
+| 5 | 🆕 | 장동혁 | 1000+ | 12-24 13:10 | ['승소' 배현진 "장동혁 지도부에 사법적 사망선고‥…](https://imnews.imbc.com/news/2026/politics/article/10002917_36911.html) |
+| 6 | 🆕 | 삼성중공업 | 500+ | 12-24 12:40 | [경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 …](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363) |
+| 7 | 🆕 | 광주광역시 | 500+ | 12-24 12:40 | [강진-광주고속도로 통행료 구간별 1천100~1천40…](https://www.yna.co.kr/view/AKR20261224063400054) |
+| 8 | 🆕 | 대구 fc | 100+ | 12-24 12:40 | ['K리그1 승격' 대구, 센터백 김강산과 2029년…](https://www.yna.co.kr/view/AKR20261223114300007) |
+| 9 | 🆕 | 강성형 | 200+ | 12-24 12:30 | [‘조던 30점’ 현대건설, IBK기업은행 3-1 제…](https://www.jemin.com/news/articleView.html?idxno=854674) |
+| 10 | 🆕 | chuyển khoản | 200+ | 12-24 12:30 | [Người đàn ông ở Cà Mau chuyể…](https://cafef.vn/nguoi-dan-ong-o-ca-mau-chuyen-khoan-24000000-dong-vao-tai-khoan-mang-ten-hang-ngoc-d-cong-an-ra-soat-xac-minh-giao-dich-188261223133559893.chn) |
 
 ## 🕒 2026-12-24 08:57:40
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
