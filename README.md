@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-25 04:25:04 (KST)**
+> 마지막 업데이트: **2026-12-25 08:41:23 (KST)**
+
+## 🕒 2026-12-25 08:41:23
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 양민혁 | 100+ | 12-25 07:30 | [‘한국인 전멸’ PL에서 또 살아남은 ‘늦깎이 노력…](https://www.footballist.co.kr/news/articleView.html?idxno=218230) |
+| 2 | 🆕 | 음주 운전 | 500+ | 12-25 07:20 | [원주서 음주운전 승용차가 중앙선 넘어 연쇄 충돌…4…](https://www.yna.co.kr/view/AKR20261225013100062) |
+| 3 | 🆕 | 天气 | 500+ | 12-25 07:10 | [布宜诺斯艾利斯的天气：12月25日有暴风雨，圣诞节周末天…](https://noticiasambientales.com/environment-zh/%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E7%9A%84%E5%A4%A9%E6%B0%94%EF%BC%9A12%E6%9C%8825%E6%97%A5%E6%9C%89%E6%9A%B4%E9%A3%8E%E9%9B%A8%EF%BC%8C%E5%9C%A3%E8%AF%9E%E8%8A%82/) |
+| 4 | 🆕 | 박주호 | 500+ | 12-25 07:00 | ['여섯 식구' 박주호♥안나, 조리원 퇴소하자마자 갓…](https://biz.chosun.com/entertainment/enter_general/2026/12/24/MZTDOMJSGY3GEOBSMMYGMYZXG4/) |
+| 5 | 🆕 | 배재정 | 200+ | 12-25 07:00 | [배재정 전 의원, 정당법·정치자금법 위반 벌금형](https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008351) |
+| 6 | 🆕 | 관광버스 | 1000+ | 12-25 07:00 | [강진-광주 고속도로 개통 축하 관광버스 대규모 퍼레…](https://www.yna.co.kr/view/AKR20261224133900054) |
+| 7 | 🆕 | 집 | 100+ | 12-25 07:00 | ['4월 결혼' 이규한, '♥솔비' 결혼 선물 지켰다…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MQ2TSYJTMI4DCZRSME3GMZBXG4/) |
+| 8 | 🆕 | 날씨 | 100000+ | 12-25 06:50 | [‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다](https://news.kbs.co.kr/news/view.do?ncd=8747843) |
+| 9 | 🆕 | weather | 2000+ | 12-25 06:50 | [NFL weather report, Texans-E…](https://sports.yahoo.com/nfl/articles/nfl-weather-report-week-16-153300347.html) |
+| 10 | 🆕 | schd | 200+ | 12-25 06:50 | [SCHD: No Longer A Dividend G…](https://seekingalpha.com/article/4979892-schd-no-longer-a-dividend-growth-play) |
 
 ## 🕒 2026-12-25 04:25:04
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | - | 금정산국립공원 | 2000+ | 12-20 22:00 | [부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려](https://www.yna.co.kr/view/AKR20261220040800051) |
 | 9 | - | 브래디 앤더슨 | 200+ | 12-20 22:00 | [미운 우리 새끼 : 브래디 앤더슨, 천무 스테파니에…](https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135906) |
 | 10 | - | 레드 데드 리뎀션 2 | 500+ | 12-20 21:50 | [The Witcher 4 is still all a…](https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/) |
-
-## 🕒 2026-12-20 23:54:29
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 맨유 아스날 | 100+ | - | - |
-| 2 | ▼1 | 브라이턴 대 입스위치 | 500+ | - | - |
-| 3 | ▼1 | 레이더 | 200+ | - | - |
-| 4 | ▼1 | 파리바게뜨 | 200+ | - | - |
-| 5 | ▼1 | 선덜랜드 대 크리스털 팰리스 | 2000+ | - | - |
-| 6 | ▼1 | 노팅엄 포레스트 대 에버턴 | 1000+ | - | - |
-| 7 | ▼1 | 배달 | 500+ | - | - |
-| 8 | ▼1 | 금정산국립공원 | 2000+ | - | - |
-| 9 | ▼1 | 브래디 앤더슨 | 200+ | - | - |
-| 10 | ▼1 | 레드 데드 리뎀션 2 | 500+ | - | - |
