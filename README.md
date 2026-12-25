@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-25 12:24:47 (KST)**
+> 마지막 업데이트: **2026-12-25 19:57:36 (KST)**
+
+## 🕒 2026-12-25 19:57:36
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 민생회복 소비쿠폰 | 1000+ | 12-25 18:50 | [울산 동구, 정부 평가 2건서 재정 인센티브 2억원…](https://www.yna.co.kr/view/AKR20261224104000057) |
+| 2 | 🆕 | 삼전동 화재 | 500+ | 12-25 18:40 | [[속보] 오후 4시 26분 신고 접수…"검은 연기 …](https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG) |
+| 3 | 🆕 | harry potter | 100+ | 12-25 18:40 | [How to Watch HBO Max’s New ‘…](https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/) |
+| 4 | 🆕 | 크로스2 | 100+ | 12-25 18:30 | [차인표, 24년차 윤경호에 "신인인 줄"…'무례' …](https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/) |
+| 5 | 🆕 | 채소 | 500+ | 12-25 18:10 | [채소 많이 먹으면 혈압 낮아지는 이유 찾았다](https://zdnet.co.kr/view/?no=20261225120836) |
+| 6 | 🆕 | 더불어민주당 | 100+ | 12-25 18:10 | [민주 이건태 "전남대는 좀 다를 줄‥만나서 얘기하고…](https://imnews.imbc.com/news/2026/politics/article/10003151_36911.html) |
+| 7 | 🆕 | 제이크 폴 | 200+ | 12-25 17:50 | [“지면 은퇴“ 복싱 유튜버 복서 제이크 폴, 복귀전…](https://www.donga.com/news/Inter/article/all/20261225/135266245/1) |
+| 8 | 🆕 | 가요대전 라인업 | 500+ | 12-25 17:30 | [2026 SBS 가요대전 30th 2회 다시보기 :…](https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611) |
+| 9 | 🆕 | sbs | 500+ | 12-25 17:20 | ["Taxi Flew Through the Air".…](https://news.sbs.co.kr/english/article.do?news_id=N1008909894) |
+| 10 | 🆕 | 넷플릭스 | 5000+ | 12-25 17:00 | [시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, …](https://www.mediatoday.co.kr/news/articleView.html?idxno=339339) |
 
 ## 🕒 2026-12-25 12:24:47
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 대진연 | 100+ | 12-21 00:50 | [캠퍼스 난입한 유튜버·외부단체…대학생들 "정쟁의 도…](https://www.yna.co.kr/view/AKR20261219038900004) |
 | 9 | 🆕 | arsenal vs man utd | 1000+ | 12-21 00:40 | [Arsenal vs Manchester United…](https://www.bbc.com/sport/football/live/c5j9mkye87kkt) |
 | 10 | 🆕 | 알나스르 대 알콜루드 클럽 | 1000+ | 12-21 00:40 | [Licensable picture: Besiktas…](https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI) |
-
-## 🕒 2026-12-21 00:17:18
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 이병태 | 1000+ | 12-20 23:00 | [이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”](https://www.munhwa.com/article/11639903) |
-| 2 | 🆕 | 피의자 | 1000+ | 12-20 23:00 | [특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피…](https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549) |
-| 3 | 🆕 | dk | 100+ | 12-20 22:50 | [Sonia Gandhi is like a ‘Rajm…](https://www.thehindu.com/news/national/karnataka/sonia-gandhi-is-like-a-rajmata-harassment-of-such-a-leader-does-not-befit-democracy-says-karnataka-chief-minister-dk-shivakumar/article71838001.ece) |
-| 4 | ▼3 | 맨유 아스날 | 100+ | 12-20 22:40 | ["맨유가 강등당할 것 같냐고? NO" 19위 추락한…](https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/) |
-| 5 | ▼3 | 브라이턴 대 입스위치 | 1000+ | 12-20 22:20 | [Brighton & Hove Albion vs Ip…](https://www.bbc.com/sport/football/live/c6m2ld1481k7t) |
-| 6 | ▼3 | 레이더 | 200+ | 12-20 22:20 | [中 견제하는 日, 1250km 밖 외딴섬에 레이더 …](https://www.donga.com/news/Inter/article/all/20261220/135232567/1) |
-| 7 | ▼3 | 파리바게뜨 | 200+ | 12-20 22:20 | [파리바게뜨, 19일 전 품목 10% 할인…20일엔 …](https://www.koreadaily.com/article/20261219080031449) |
-| 8 | ▼3 | 선덜랜드 대 크리스털 팰리스 | 2000+ | 12-20 22:10 | [토트넘 출신 작심 발언, 프리미어리그 향해 정면 항…](https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881) |
-| 9 | ▼3 | 노팅엄 포레스트 대 에버턴 | 1000+ | 12-20 22:10 | [노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 …](https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the) |
-| 10 | ▼3 | 배달 | 500+ | 12-20 22:10 | [배달 오토바이 막아선 ‘천룡인 아파트’···5년째 …](https://www.khan.co.kr/article/202612201519001) |
