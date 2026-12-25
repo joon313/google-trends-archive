@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-25 08:41:23 (KST)**
+> 마지막 업데이트: **2026-12-25 12:24:47 (KST)**
+
+## 🕒 2026-12-25 12:24:47
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 안도 미키 | 100+ | 12-25 11:20 | [김연아 1.29점 차로 꺾었던 日 피겨 스타, 미혼…](https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/) |
+| 2 | 🆕 | 주일 미군 | 100+ | 12-25 11:00 | [美·日, 주일미군 분담금 57% 증액 사실상 합의……](https://www.koreadaily.com/article/20261223221827777) |
+| 3 | 🆕 | 차승원 | 200+ | 12-25 10:50 | [설현도 보고 입틀막! 차승원의 [1등 제육볶음]👍 …](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742) |
+| 4 | 🆕 | 마산해양신도시 | 100+ | 12-25 10:40 | [마산해양신도시, 돝섬·어시장 묶어 새 판 짠다](https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007564) |
+| 5 | 🆕 | 주거 | 1000+ | 12-25 10:30 | [인천시·iH 광역주거복지센터, 주거복지 발전 공로 …](https://www.newstown.co.kr/news/articleView.html?idxno=726750) |
+| 6 | 🆕 | 세종경찰청 | 100+ | 12-25 10:20 | [경북도교육청, 학교 119 비상벨에 112 신고 기…](https://www.yna.co.kr/view/AKR20261224165000053) |
+| 7 | 🆕 | 수수료 | 100+ | 12-25 10:10 | [보험설계사 수수료 4년 나눠 준다…가입 후 ‘나 몰…](https://www.kukinews.com/article/view/kuk202612230193) |
+| 8 | 🆕 | 탁구 | 1000+ | 12-25 10:00 | [94세에 세계 탁구 준우승… 그런데 요즘 더 좋은 …](https://www.chosun.com/sports/sports_general/2026/12/25/UOEXNDAQHVF7JCXI446XN5MV24/) |
+| 9 | 🆕 | 개 | 1000+ | 12-25 10:00 | [전남광주특별시, 통합 첫해 직원 격려 위한 소통 행…](https://gj.nocutnews.co.kr/news/6627045) |
+| 10 | 🆕 | 해군 부사관 | 1000+ | 12-25 09:50 | [해군 부사관 124명 임관…쌍둥이 자매 동반입대·재…](https://www.yna.co.kr/view/AKR20261224120000052) |
 
 ## 🕒 2026-12-25 08:41:23
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | ▼3 | 선덜랜드 대 크리스털 팰리스 | 2000+ | 12-20 22:10 | [토트넘 출신 작심 발언, 프리미어리그 향해 정면 항…](https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881) |
 | 9 | ▼3 | 노팅엄 포레스트 대 에버턴 | 1000+ | 12-20 22:10 | [노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 …](https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the) |
 | 10 | ▼3 | 배달 | 500+ | 12-20 22:10 | [배달 오토바이 막아선 ‘천룡인 아파트’···5년째 …](https://www.khan.co.kr/article/202612201519001) |
-
-## 🕒 2026-12-21 00:00:37
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | - | 맨유 아스날 | 100+ | 12-20 22:40 | ["맨유가 강등당할 것 같냐고? NO" 19위 추락한…](https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/) |
-| 2 | - | 브라이턴 대 입스위치 | 500+ | 12-20 22:20 | [Brighton & Hove Albion vs Ip…](https://www.bbc.com/sport/football/live/c6m2ld1481k7t) |
-| 3 | - | 레이더 | 200+ | 12-20 22:20 | [中 견제하는 日, 1250km 밖 외딴섬에 레이더 …](https://www.donga.com/news/Inter/article/all/20261220/135232567/1) |
-| 4 | - | 파리바게뜨 | 200+ | 12-20 22:20 | [파리바게뜨, 19일 전 품목 10% 할인…20일엔 …](https://www.koreadaily.com/article/20261219080031449) |
-| 5 | - | 선덜랜드 대 크리스털 팰리스 | 2000+ | 12-20 22:10 | [토트넘 출신 작심 발언, 프리미어리그 향해 정면 항…](https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881) |
-| 6 | - | 노팅엄 포레스트 대 에버턴 | 1000+ | 12-20 22:10 | [노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 …](https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the) |
-| 7 | - | 배달 | 500+ | 12-20 22:10 | [배달 오토바이 막아선 ‘천룡인 아파트’···5년째 …](https://www.khan.co.kr/article/202612201519001) |
-| 8 | - | 금정산국립공원 | 2000+ | 12-20 22:00 | [부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려](https://www.yna.co.kr/view/AKR20261220040800051) |
-| 9 | - | 브래디 앤더슨 | 200+ | 12-20 22:00 | [미운 우리 새끼 : 브래디 앤더슨, 천무 스테파니에…](https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135906) |
-| 10 | - | 레드 데드 리뎀션 2 | 500+ | 12-20 21:50 | [The Witcher 4 is still all a…](https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/) |
