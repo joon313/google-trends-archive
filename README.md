@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-25 19:57:36 (KST)**
+> 마지막 업데이트: **2026-12-26 02:34:11 (KST)**
+
+## 🕒 2026-12-26 02:34:11
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 삼성전기 | 100+ | 12-26 00:20 | [[단독] 삼성전기, 부산 MLCC 공장에 8000억…](https://www.hankyung.com/article/202612251927i) |
+| 2 | 🆕 | 이선민 | 100+ | 12-26 00:00 | ["모발 이식 5일차" 이선민, 모자 탈출→구성환도 …](https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/) |
+| 3 | 🆕 | 대한민국 | 200+ | 12-25 23:50 | - |
+| 4 | 🆕 | 임혜인 | 200+ | 12-25 23:20 | [임혁필 딸 임혜인, 서울예대 수시 합격.."재수하며…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/) |
+| 5 | 🆕 | 배준호 | 200+ | 12-25 22:30 | [EPL, 5대 축구 리그 중 유일하게 크리스마스에도…](https://www.donga.com/news/Inter/article/all/20261225/135266433/1) |
+| 6 | 🆕 | 시가총액 | 1000+ | 12-25 22:20 | [앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격](https://www.yna.co.kr/view/AKR20261225005300009) |
+| 7 | 🆕 | 너의 그라운드 | 200+ | 12-25 22:20 | [‘너의 그라운드’ 한효주·공명, 13년 만에 재회한…](https://www.jemin.com/news/articleView.html?idxno=855097) |
+| 8 | 🆕 | 성시경 | 200+ | 12-25 22:20 | [신승훈 X 성시경 - Silver Bells   K…](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480) |
+| 9 | 🆕 | 미디어오늘 | 100+ | 12-25 22:20 | [조국 "탄핵철회 주장은 비겁 그 자체‥조희대 헌법 …](https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html) |
+| 10 | 🆕 | 전북 현대 모터스 fc | 200+ | 12-25 22:10 | ['왼발 스페셜리스트' 이영재, 평생의 동반자 만났다…](https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/) |
 
 ## 🕒 2026-12-25 19:57:36
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 한남더힐아파트 | 100+ | 12-21 06:00 | - |
 | 9 | 🆕 | 로베르트 레반도프스키 | 200+ | 12-21 05:50 | [레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센…](https://sports.khan.co.kr/article/202612191141003) |
 | 10 | 🆕 | 레알마드리드 | 5000+ | 12-21 05:40 | [마지막 퍼즐은 박동원… FA 사상 첫 1000억 보…](https://www.segye.com/newsView/20261220508161) |
-
-## 🕒 2026-12-21 04:22:04
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | pl | 200+ | 12-21 02:20 | [Leśnicy alarmują, może dojść…](https://zielona.interia.pl/program-czysta-polska/video-lesnicy-alarmuja-moze-dojsc-do-tragedii-polacy-podchodza-za,nId,23590904) |
-| 2 | 🆕 | 숲 | 500+ | 12-21 01:50 | [숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다](https://www.vegannews.co.kr/news/article.html?no=426630) |
-| 3 | 🆕 | อาร์เซนอล พบ แมนยู | 200+ | 12-21 01:40 | [LIVE ดูบอลสด อาร์เซนอล พบ แม…](https://www.thairath.co.th/sport/eurofootball/premierleague/2976999) |
-| 4 | 🆕 | arsenal đấu với man utd | 200+ | 12-21 01:40 | [Đối thủ cạnh tranh của MU th…](https://znews.vn/doi-thu-canh-tranh-cua-mu-thua-tham-post1704541.html) |
-| 5 | 🆕 | al-nassr vs al kholood | 200+ | 12-21 01:40 | [Licensable picture: Bundesli…](https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxRlNHNjM) |
-| 6 | 🆕 | 우니온 베를린 대 호펜하임 | 500+ | 12-21 01:30 | [우니온 베를린, 호펜하임에 1-5 완패…정우영 선발…](https://news.jkn.co.kr/post/1181671) |
-| 7 | 🆕 | celta vs atlético | 100+ | 12-21 01:00 | [El calendario de los próximo…](https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-atletico-de-madrid-tras-vencer-2-0-al-celta) |
-| 8 | 🆕 | 대진연 | 100+ | 12-21 00:50 | [캠퍼스 난입한 유튜버·외부단체…대학생들 "정쟁의 도…](https://www.yna.co.kr/view/AKR20261219038900004) |
-| 9 | 🆕 | arsenal vs man utd | 1000+ | 12-21 00:40 | [Arsenal vs Manchester United…](https://www.bbc.com/sport/football/live/c5j9mkye87kkt) |
-| 10 | 🆕 | 알나스르 대 알콜루드 클럽 | 1000+ | 12-21 00:40 | [Licensable picture: Besiktas…](https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI) |
