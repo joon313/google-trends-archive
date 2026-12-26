@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-27 00:32:46 (KST)**
+> 마지막 업데이트: **2026-12-27 04:43:26 (KST)**
+
+## 🕒 2026-12-27 04:43:26
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | hull vs liverpool | 100+ | 12-27 03:20 | [Preview: Hull City vs Liverp…](https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html) |
+| 2 | 🆕 | 에버튼 대 선덜랜드 순위 | 500+ | 12-27 02:10 | [데이비드 모예스, 에버턴 최다 경기 감독에게 아직 …](https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/) |
+| 3 | 🆕 | 엄지성 | 100+ | 12-27 02:10 | ['엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 …](https://www.jemin.com/news/articleView.html?idxno=855368) |
+| 4 | 🆕 | 헐 시티 대 리버풀 | 5000+ | 12-27 01:40 | ['출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌…](https://www.sportschosun.com/football/2026-12-24/202612240100142630010614) |
+| 5 | 🆕 | 레스터 시티 대 afc 윔블던 | 100+ | 12-27 01:40 | [Leicester City 4-1 AFC Wimbl…](https://www.bbc.com/sport/football/live/cqgllk27kle6t) |
+| 6 | 🆕 | 기사 | 500+ | 12-27 01:00 | [서해안고속도로 고창 대산휴게소 인근서 눈길 차량 추…](https://news.kbs.co.kr/news/view.do?ncd=8748841) |
+| 7 | 🆕 | 웨스트 햄 대 노리치 시티 | 200+ | 12-27 00:50 | [웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 …](https://m.dongqiudi.com/ko/live/4563776) |
+| 8 | 🆕 | 군함 | 200+ | 12-27 00:30 | [주유엔 미 대사 "쿠바 정권 고립돼‥존립 기반 붕괴…](https://imnews.imbc.com/news/2026/world/article/10003338_36925.html) |
+| 9 | 🆕 | 임종훈 | 200+ | 12-27 00:10 | [세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진…](https://www.donga.com/news/Sports/article/all/20261226/135269279/1) |
+| 10 | 🆕 | 셀틱 대 머더웰 | 500+ | 12-26 23:40 | [셀틱, 머더웰과 1-1 무승부…막판 동점골 허용](https://news.jkn.co.kr/post/1199223) |
 
 ## 🕒 2026-12-27 00:32:46
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 인공지능 | 500+ | 12-22 12:50 | [KT·LGU+, 피클과 나란히 맞손…인프라·통신 협…](https://www.yna.co.kr/view/AKR20261222059451017) |
 | 9 | 🆕 | 동부건설 | 1000+ | 12-22 12:40 | [동부건설, 송도 반도체 테스트 공장 13개월 만에 …](https://www.viva100.com/article/20261222500633) |
 | 10 | 🆕 | 개인정보 | 200+ | 12-22 12:40 | [나라별로 다른 아동 개인정보 보호…APEC 21개국…](https://www.yna.co.kr/view/AKR20261222043700530) |
-
-## 🕒 2026-12-22 08:49:33
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 손새은 | 200+ | 12-22 07:40 | - |
-| 2 | 🆕 | 마이너스 통장 | 200+ | 12-22 07:30 | [믿었던 비상금마저 초비상…'이 통장' 가진 직장인들…](https://www.hankyung.com/article/2026122135761) |
-| 3 | 🆕 | 오픈ai | 200+ | 12-22 07:30 | [차세대 게임 개발](https://openai.com/ko-KR/index/next-generation-game-development/) |
-| 4 | 🆕 | 자산 | 200+ | 12-22 07:20 | ["전통금융·크립토 융합 가속화"…해시키가 꼽은 '새…](https://marketin.edaily.co.kr/News/ReadE?newsId=04346006645680816) |
-| 5 | 🆕 | 투수 | 500+ | 12-22 07:20 | [롯데서 방출된 투수 최충연, 은퇴 후 지도자로 새출…](https://www.newsis.com/view/NISX20261220_0003916406) |
-| 6 | 🆕 | s&p 500 | 1000+ | 12-22 07:10 | [Major 3 Indexes Rise for 4 C…](https://news.sbs.co.kr/english/article.do?news_id=N1008903804) |
-| 7 | 🆕 | 오현규 | 5000+ | 12-22 06:50 | [토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료…](https://www.yna.co.kr/view/AKR20261222026300007) |
-| 8 | 🆕 | 중견수 | 200+ | 12-22 06:50 | [박성한·김주원에 'MVP' 김도영 가세…최고 유격수…](https://www.newsis.com/view/NISX20261221_0003917968) |
-| 9 | 🆕 | 대한민국 국회 법제사법위원회 | 2000+ | 12-22 06:40 | ["계엄날 썼다던 성명서 내라"…"직권남용" 맞서자 …](https://news.jtbc.co.kr/article/NB12334116) |
-| 10 | 🆕 | 로보택시 | 200+ | 12-22 06:40 | [자율주행차가 3000대나 달린다고?! - 전체   …](https://www.korea.kr/multi/visualNewsView.do?newsId=148978375) |
