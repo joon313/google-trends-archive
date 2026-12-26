@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-27 04:43:26 (KST)**
+> 마지막 업데이트: **2026-12-27 08:05:24 (KST)**
+
+## 🕒 2026-12-27 08:05:24
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 예금 | 500+ | 12-27 07:00 | [은행권 정기예금 금리 줄인상…"시장금리 상승 반영"…](https://stock.mk.co.kr/news/view/1156658) |
+| 2 | 🆕 | 김영철 | 2000+ | 12-27 06:50 | [주식·코인 “잘 안 한다”던 김영철, 6억1000만…](https://www.segye.com/newsView/20261218509655) |
+| 3 | 🆕 | นิวคาสเซิล พบ แมนซิตี | 100+ | 12-27 06:50 | [พรีเมียร์ลีก: หมุดหมาย: เฌเร…](https://m.dongqiudi.com/th/article/100106879) |
+| 4 | 🆕 | newcastle đấu với man city | 100+ | 12-27 06:50 | [Kết quả bóng đá Newcastle - …](https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html) |
+| 5 | 🆕 | 인도 | 500+ | 12-27 06:40 | [Ousted PM Sheikh Hasina vows…](https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return) |
+| 6 | 🆕 | 대구신문 | 1000+ | 12-27 06:20 | - |
+| 7 | 🆕 | 맨체스터 유나이티드 fc | 200+ | 12-27 05:50 | [[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나…](https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/) |
+| 8 | 🆕 | 김종국 | 2000+ | 12-27 05:20 | [김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에…](https://www.mk.co.kr/news/broadcasting-service/12243408) |
+| 9 | 🆕 | newcastle vs man city | 500+ | 12-27 05:20 | [Newcastle 1-2 Man City: City…](https://www.bbc.com/sport/football/live/cm200679g4e5t) |
+| 10 | 🆕 | 풀럼 대 브라이턴 & 호브 앨비언 fc | 200+ | 12-27 03:50 | [Fulham 0-4 Brighton: Hinshel…](https://www.bbc.com/sport/football/live/cmx22kxzd1z9t) |
 
 ## 🕒 2026-12-27 04:43:26
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 썬더스 대 울산 현대모비스 | 1000+ | 12-22 18:50 | [◇오늘의 경기(22일)](https://www.yna.co.kr/view/AKR20261221012400007) |
 | 9 | 🆕 | 배임죄 | 1000+ | 12-22 18:40 | [207만명 이자 부담 덜어준다고? 정부가 50조원 …](https://story.pay.naver.com/content/4293_3_C1) |
 | 10 | 🆕 | 디플러스 기아 | 200+ | 12-22 18:20 | [기아차 이름을 단 프로게임단은 왜 6개월간 임금체불…](https://www.ilemonde.com/news/articleView.html?idxno=31262) |
-
-## 🕒 2026-12-22 14:43:50
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 국무회 의 | 1000+ | 12-22 13:40 | [[속보] 이 대통령 “어떤 가시밭길도 피하지 않고……](https://www.khan.co.kr/article/202612221023001) |
-| 2 | 🆕 | 전기 요금 | 200+ | 12-22 13:40 | [내년 4월 산업용 전기요금 지역별 차등…남부권 kW…](https://www.yna.co.kr/view/AKR20261222064100530) |
-| 3 | 🆕 | 스마트폰 | 200+ | 12-22 13:20 | [LGU+, AI 안심·교육 기능 담은 키즈용 무너폰…](https://www.yna.co.kr/view/AKR20261222036400017) |
-| 4 | 🆕 | 제니 | 1000+ | 12-22 13:10 | [제니 리허설 영상에 때아닌 몸매 품평…"연예인도 사…](https://www.yonhapnewstv.co.kr/news/AKR20261222090358Hyo) |
-| 5 | 🆕 | 존리 | 200+ | 12-22 13:00 | ["수익률 30%라서 판다? 부적절…코스피 5만도 가…](https://www.mt.co.kr/stock/2026/12/22/2026122209053255313) |
-| 6 | 🆕 | 현행범 | 200+ | 12-22 12:50 | [“가족들이 내 물건 건드려 화났다” 집에 불 지른 …](https://www.khan.co.kr/article/202612212258001) |
-| 7 | 🆕 | 카를로스 알카라스 | 500+ | 12-22 12:50 | [[김경무의 오디세이] ‘코트 위의 품격’인가, ‘팬…](https://www.tennis.co.kr/news/articleView.html?idxno=54518) |
-| 8 | 🆕 | 인공지능 | 500+ | 12-22 12:50 | [KT·LGU+, 피클과 나란히 맞손…인프라·통신 협…](https://www.yna.co.kr/view/AKR20261222059451017) |
-| 9 | 🆕 | 동부건설 | 1000+ | 12-22 12:40 | [동부건설, 송도 반도체 테스트 공장 13개월 만에 …](https://www.viva100.com/article/20261222500633) |
-| 10 | 🆕 | 개인정보 | 200+ | 12-22 12:40 | [나라별로 다른 아동 개인정보 보호…APEC 21개국…](https://www.yna.co.kr/view/AKR20261222043700530) |
