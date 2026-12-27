@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-28 01:30:24 (KST)**
+> 마지막 업데이트: **2026-12-28 06:02:52 (KST)**
+
+## 🕒 2026-12-28 06:02:52
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 재판 | 200+ | 12-28 04:30 | [전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속](https://www.yna.co.kr/view/AKR20261226048300004) |
+| 2 | 🆕 | premier league | 100+ | 12-28 03:40 | [Premier League LIVE: Crystal…](https://www.bbc.com/sport/football/live/cmzx919g7xz3t) |
+| 3 | 🆕 | 프리미어리그 | 500+ | 12-28 03:30 | ['손흥민 넘어선' 맨시티 홀란, EPL 통산 149…](https://www.yna.co.kr/view/AKR20261227014900007) |
+| 4 | 🆕 | 크리스털 팰리스 대 아스널 | 5000+ | 12-28 03:10 | [크리스탈 팰리스 vs 아스널 예측: 홈팀은 큰 도전…](https://www.vietnam.vn/ko/nhan-dinh-crystal-palace-vs-arsenal-chu-nha-dung-truoc-thu-thach-lon) |
+| 5 | 🆕 | 코번트리 시티 fc 대 첼시 | 2000+ | 12-28 02:50 | ['주앙 페드루 해트트릭' 첼시, 코번트리 원정 3-…](https://www.jemin.com/news/articleView.html?idxno=855610) |
+| 6 | 🆕 | 맨유 | 2000+ | 12-28 02:00 | [‘최악 성적’에 성탄 연휴도 포기한 맨유 감독 “연…](https://www.sedaily.com/article/20131257) |
+| 7 | 🆕 | 무료중계 | 100+ | 12-28 02:00 | [[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜…](https://www.sportschosun.com/football/2026-12-27/202612270100153810011587) |
+| 8 | 🆕 | แมนยู พบ ฟอเรสต์ | 200+ | 12-28 01:50 | [ดูบอลสด แมนยู พบ น็อตติ้งแฮม…](https://www.sanook.com/sport/1674897/) |
+| 9 | 🆕 | 알나스르 | 100+ | 12-28 01:20 | [AFC 챔피언스 리그 알 나스르 대 알 와슬 경기 …](https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo) |
+| 10 | 🆕 | 굴 | 200+ | 12-28 01:10 | [전남광주해수원, 굴 양식 다각화로 생산성 향상 가능…](https://www.thekorea.kr/news/580908) |
 
 ## 🕒 2026-12-28 01:30:24
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | kg모빌리티 | 5000+ | 12-23 19:40 | [KGM, 렉스턴 PHEV 4390만원 승부수…"글로…](https://zdnet.co.kr/view/?no=20261223124756) |
 | 9 | 🆕 | 윤정수 | 2000+ | 12-23 19:00 | [원진서 “윤정수 처음 만났을 때 파산 직전…자신감 …](https://www.donga.com/news/Culture/article/all/20261223/135254027/1) |
 | 10 | 🆕 | 목사 | 1000+ | 12-23 18:50 | [공천 대가 금품 요구 혐의 전광훈 목사에 징역 5년…](https://www.yna.co.kr/view/AKR20261223154300004) |
-
-## 🕒 2026-12-23 15:03:37
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | warriors vs mavericks | 100+ | 12-23 14:00 | [MMBets Game of the Week: Can…](https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64777/dallas-mavericks-at-golden-state-warriors-fanduel-betting-preview-december-22-flagg-curry) |
-| 2 | 🆕 | 김용빈 | 500+ | 12-23 13:50 | [7세 최연소부터 설운도 아들까지 올하트 9명 폭발……](https://www.jemin.com/news/articleView.html?idxno=854358) |
-| 3 | 🆕 | 충남혁신도시 | 1000+ | 12-23 13:40 | [충남지사 "공공기관 12곳 이전 환영…종합 지원계획…](https://www.yna.co.kr/view/AKR20261223077300063) |
-| 4 | 🆕 | 요나단 페라 자 | 2000+ | 12-23 13:30 | [프로야구 한화, 'WBC 한국전 홈런' 페어차일드 …](https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html) |
-| 5 | 🆕 | 김주원 | 2000+ | 12-23 13:20 | [프로야구 NC, 김주원과 10년 310억원 역대 최…](https://www.yna.co.kr/view/AKR20261223100900007) |
-| 6 | 🆕 | 경남신문 | 200+ | 12-23 13:20 | [2차 공공기관 이전 6곳 불과 경남 "전혀 예상 못…](https://www.yna.co.kr/view/AKR20261223084100052) |
-| 7 | 🆕 | 에어서울 | 200+ | 12-23 13:20 | [[단독] 객실 승무원이 실수로 승객 노트북 파손…에…](https://m.ekn.kr/view.php?key=20261222029136404) |
-| 8 | 🆕 | 범죄 | 200+ | 12-23 13:10 | [섬유유연제·도자기에 마약을‥중수청 마약사범 16명 …](https://imnews.imbc.com/news/2026/society/article/10002607_36918.html) |
-| 9 | 🆕 | 안경 | 1000+ | 12-23 12:50 | [AI 안경 쓰고 국가자격시험 7차례 부정행위…30대…](https://www.donga.com/news/Society/article/all/20261223/135253340/2) |
-| 10 | 🆕 | 전남대 | 10000+ | 12-23 12:40 | [서울대·서강대도 탄핵규탄 결의‥오늘 총궐기대회](https://imnews.imbc.com/replay/2026/nw1200/article/10002615_36967.html) |
