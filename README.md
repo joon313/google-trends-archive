@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-27 18:27:55 (KST)**
+> 마지막 업데이트: **2026-12-28 01:30:24 (KST)**
+
+## 🕒 2026-12-28 01:30:24
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 알나스르 대 알와슬 | 500+ | 12-28 00:20 | [Why isn’t Cristiano Ronaldo …](https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6) |
+| 2 | 🆕 | coventry city vs chelsea | 100+ | 12-27 23:50 | [Gruev own goal helps Aston V…](https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/) |
+| 3 | 🆕 | 첼시 | 1000+ | 12-27 23:40 | [양민혁 철저히 외면하고 25년 만에 PL 승격하더니…](https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829) |
+| 4 | 🆕 | 제니 | 1000+ | 12-27 23:30 | [200억에 산 대사관 싹 밀었다…제니, 562평 빌…](https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257) |
+| 5 | 🆕 | india national cricket team vs sri lanka national cricket team | 1000+ | 12-27 23:30 | [Ball by Ball Commentary & Li…](https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/ball-by-ball-commentary) |
+| 6 | 🆕 | 원더독스 | 200+ | 12-27 23:00 | [7점 차에도 포기 없었다…김연경 원더독스 악착 수비…](https://www.jemin.com/news/articleView.html?idxno=855601) |
+| 7 | 🆕 | 천위페이 | 200+ | 12-27 22:50 | - |
+| 8 | 🆕 | 청담동 | 1000+ | 12-27 22:40 | [‘65억→33억’ 김태희·비 살던 청담동 집도 세 …](https://biz.heraldcorp.com/article/10980818) |
+| 9 | 🆕 | 김지영 | 100+ | 12-27 22:40 | ['여자농구 역사 썼다!' 사상 첫 자매 동반 올스타…](https://www.xportsnews.com/article/2232718) |
+| 10 | 🆕 | coventry vs chelsea | 1000+ | 12-27 22:30 | [Premier League LIVE: Coventr…](https://www.bbc.com/sport/football/live/cmzx919g7xz3t) |
 
 ## 🕒 2026-12-27 18:27:55
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 범죄 | 200+ | 12-23 13:10 | [섬유유연제·도자기에 마약을‥중수청 마약사범 16명 …](https://imnews.imbc.com/news/2026/society/article/10002607_36918.html) |
 | 9 | 🆕 | 안경 | 1000+ | 12-23 12:50 | [AI 안경 쓰고 국가자격시험 7차례 부정행위…30대…](https://www.donga.com/news/Society/article/all/20261223/135253340/2) |
 | 10 | 🆕 | 전남대 | 10000+ | 12-23 12:40 | [서울대·서강대도 탄핵규탄 결의‥오늘 총궐기대회](https://imnews.imbc.com/replay/2026/nw1200/article/10002615_36967.html) |
-
-## 🕒 2026-12-23 09:11:38
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | ionq | 100+ | 12-23 08:00 | [IONQ Inc Stock (IONQ) Moved …](https://www.tradingkey.com/news/market-movers/262358286-market-movers-ionq-20261222) |
-| 2 | 🆕 | 보험 | 200+ | 12-23 07:40 | [내년에도 9% 오른다는데…실손보험료 월 17만→2만…](https://www.khan.co.kr/article/202612230600151) |
-| 3 | 🆕 | 삼성sdi | 500+ | 12-23 07:30 | [테슬라 대규모 수주에도…삼성SDI 목표가 17% 하…](https://www.fnnews.com/news/202612230836091533) |
-| 4 | 🆕 | 불 | 100+ | 12-23 07:30 | [군산 한 아파트에서 화재…4명 경상](https://www.yna.co.kr/view/AKR20261222001100055) |
-| 5 | 🆕 | nvda | 200+ | 12-23 07:20 | [This Nvidia ETF is up about …](https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html) |
-| 6 | 🆕 | 오픈ai | 1000+ | 12-23 07:10 | [“최고 성능 쓰고 싶으면 1억달러 내라”...본색 …](https://www.mk.co.kr/news/world/12240736) |
-| 7 | 🆕 | 환태평양 조산대 | 500+ | 12-23 07:10 | [“80년 전 난카이 대지진보다 큰 지진 에너지 이미…](https://www.khan.co.kr/article/202612211501011) |
-| 8 | 🆕 | 나스닥 100 | 500+ | 12-23 07:10 | [나스닥100 들어가며 잘나가던 앤트로픽, 장중 11…](https://news.einfomax.co.kr/news/articleView.html?idxno=4450678) |
-| 9 | 🆕 | 필라델피아 반도체 지수 | 1000+ | 12-23 07:00 | [美 수출통제 강화에 기술주 휘청…반도체지수 장중 6…](https://www.yna.co.kr/view/AKR20261223006851072) |
-| 10 | 🆕 | 농협 | 200+ | 12-23 06:50 | [농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘…](https://edata.ekn.kr/article/view/ekn202612220034) |
