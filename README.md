@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-27 08:05:24 (KST)**
+> 마지막 업데이트: **2026-12-27 11:34:38 (KST)**
+
+## 🕒 2026-12-27 11:34:38
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 배윤정 | 200+ | 12-27 10:30 | [13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언…](https://www.donga.com/news/Culture/article/all/20261226/135268655/1) |
+| 2 | 🆕 | 김어준 | 500+ | 12-27 10:30 | [박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…](https://www.khan.co.kr/article/202612261136001) |
+| 3 | 🆕 | 로버트 다우니 주니어 | 100+ | 12-27 10:30 | [로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트…](https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men) |
+| 4 | 🆕 | 보일러 | 500+ | 12-27 10:20 | [삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국…](https://www.yna.co.kr/view/AKR20261227015300003) |
+| 5 | 🆕 | 네이버클라우드 | 200+ | 12-27 10:20 | [[단독] 네이버 클라우드 사이버 공격‥고객사 정보 …](https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html) |
+| 6 | 🆕 | 기안84 | 1000+ | 12-27 10:10 | - |
+| 7 | 🆕 | 트와이스 | 100+ | 12-27 10:10 | [[포토] 나연, 한 컷](https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/) |
+| 8 | 🆕 | 하계 올림픽 탁구 혼합 복식 | 500+ | 12-27 10:00 | [세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진…](https://www.donga.com/news/Sports/article/all/20261226/135269279/1) |
+| 9 | 🆕 | 폭음 | 100+ | 12-27 09:50 | [술, 자주 조금? 가끔 많이?…"둘 다 나쁘지만 굳…](https://www.yna.co.kr/view/AKR20261225023000530) |
+| 10 | 🆕 | 박정우 | 5000+ | 12-27 09:40 | ["보여드리겠다" 199일 첫 1군 완주, 백업청산 …](https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/) |
 
 ## 🕒 2026-12-27 08:05:24
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 돌싱앤모솔2 | 100+ | 12-22 23:50 | ['돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…"…](https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/) |
 | 9 | 🆕 | 두번째 시그널 | 100+ | 12-22 23:30 | [‘두번째 시그널’ 김혜수 흔적 없이 사라졌다](https://www.mk.co.kr/news/broadcasting-service/12240448) |
 | 10 | 🆕 | 스타필드 청라 | 100+ | 12-22 23:20 | [‘스타필드 청라’ 건립 속도⋯신세계, 내년 공사비 …](https://www.etoday.co.kr/news/view/2664179) |
-
-## 🕒 2026-12-22 21:59:43
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 복지 | 1000+ | 12-22 20:50 | [포항시 '내년 복지 예산 1조1537억' 편성…"촘…](https://www.newsis.com/view/NISX20261222_0003919399) |
-| 2 | 🆕 | 민지 | 2000+ | 12-22 20:50 | [어도어 "뉴진스 민지, 배우 전문 매니지먼트사에 위…](https://www.yna.co.kr/view/AKR20261222179700005) |
-| 3 | 🆕 | 김무성 | 500+ | 12-22 20:50 | [얼굴 붉힌 장동혁…원로들 ‘한동훈과 통합’ 주문에 …](https://www.hani.co.kr/arti/politics/politics_general/1293160.html) |
-| 4 | 🆕 | 연비 | 2000+ | 12-22 20:20 | [코나 하이브리드 vs 가솔린, 1만5천km 타면 기…](https://contents.premium.naver.com/bizscope/bizscope1/contents/261216070458138po) |
-| 5 | 🆕 | xbox | 200+ | 12-22 20:10 | [Xbox Live Servers Are Going …](https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile) |
-| 6 | 🆕 | 시루 케이크 | 1000+ | 12-22 19:40 | [“성심당 시루케이크 먹고싶다” 70대 엄마가 새벽부…](https://www.munhwa.com/article/11640586) |
-| 7 | 🆕 | 화가 | 500+ | 12-22 19:30 | [물과 빛으로 자연의 색 빚어낸 김택상 화백 별세](https://www.yna.co.kr/view/AKR20261222149900005) |
-| 8 | 🆕 | 썬더스 대 울산 현대모비스 | 1000+ | 12-22 18:50 | [◇오늘의 경기(22일)](https://www.yna.co.kr/view/AKR20261221012400007) |
-| 9 | 🆕 | 배임죄 | 1000+ | 12-22 18:40 | [207만명 이자 부담 덜어준다고? 정부가 50조원 …](https://story.pay.naver.com/content/4293_3_C1) |
-| 10 | 🆕 | 디플러스 기아 | 200+ | 12-22 18:20 | [기아차 이름을 단 프로게임단은 왜 6개월간 임금체불…](https://www.ilemonde.com/news/articleView.html?idxno=31262) |
