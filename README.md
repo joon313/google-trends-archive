@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-28 17:07:11 (KST)**
+> 마지막 업데이트: **2026-12-29 04:00:39 (KST)**
+
+## 🕒 2026-12-29 04:00:39
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 전라남도 | 100+ | 12-29 00:10 | [대한전문건설협회 전라남도회, 5년 연속 미래인재 육…](https://www.nocutnews.co.kr/news/6628040) |
+| 2 | 🆕 | 롯데그룹 | 100+ | 12-29 00:00 | [2027년 새해 카운트다운, 광화문·명동 전광판 1…](https://www.yna.co.kr/view/AKR20261228050700004) |
+| 3 | 🆕 | 삼성 | 2000+ | 12-28 23:50 | [삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행…](https://www.yna.co.kr/view/AKR20261228024500003) |
+| 4 | 🆕 | 옥주현 | 2000+ | 12-28 23:30 | [핑클, 22년 만에 완전체 활동 재개…KBS, 설 …](https://news.kbs.co.kr/news/view.do?ncd=8749736) |
+| 5 | 🆕 | 달 착륙 | 500+ | 12-28 23:00 | [달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의…](https://weekly.khan.co.kr/article/202612281611001) |
+| 6 | 🆕 | 카카오 | 200+ | 12-28 23:00 | [카카오모빌리티, 서울시 자율주행 사업 연장…안전 기…](https://www.yna.co.kr/view/AKR20261228037900017) |
+| 7 | 🆕 | 화사 | 100+ | 12-28 23:00 | [젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 …](https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7) |
+| 8 | 🆕 | 2028 | 100+ | 12-28 23:00 | [The 2028 Democratic presiden…](https://www.slowboring.com/p/the-2028-democratic-presidential) |
+| 9 | 🆕 | 에이티즈 | 100+ | 12-28 23:00 | [에이티즈 소속사, 멤버 열애설에 "허위 사실 유포 …](https://www.yna.co.kr/view/AKR20261228080400005) |
+| 10 | 🆕 | 서울 이랜드 fc | 1000+ | 12-28 22:40 | [[공식발표] "목표는 오직 승격뿐!" 서울E, 양발…](https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/) |
 
 ## 🕒 2026-12-28 17:07:11
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 대구 fc | 100+ | 12-24 12:40 | ['K리그1 승격' 대구, 센터백 김강산과 2029년…](https://www.yna.co.kr/view/AKR20261223114300007) |
 | 9 | 🆕 | 강성형 | 200+ | 12-24 12:30 | [‘조던 30점’ 현대건설, IBK기업은행 3-1 제…](https://www.jemin.com/news/articleView.html?idxno=854674) |
 | 10 | 🆕 | chuyển khoản | 200+ | 12-24 12:30 | [Người đàn ông ở Cà Mau chuyể…](https://cafef.vn/nguoi-dan-ong-o-ca-mau-chuyen-khoan-24000000-dong-vao-tai-khoan-mang-ten-hang-ngoc-d-cong-an-ra-soat-xac-minh-giao-dich-188261223133559893.chn) |
-
-## 🕒 2026-12-24 08:57:40
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 산타 | 1000+ | 12-24 07:50 | [[손바닥 경제] 주식시장에도 산타 선물이](https://www.busan.com/view/busan/view.php?code=2026122318254312962) |
-| 2 | 🆕 | 이재근 | 100+ | 12-24 07:40 | [KB국민은행, 시가 4배에 인니 은행 지분 매입할 …](https://contents.premium.naver.com/newsfield/newsfieldpremium/contents/261223082748936qm) |
-| 3 | 🆕 | 포스코 | 100+ | 12-24 07:40 | [포스코, 중소기업과 상생 강화…8년간 협력기금 14…](https://www.yna.co.kr/view/AKR20261223159500053) |
-| 4 | 🆕 | 홍윤화 | 500+ | 12-24 07:30 | [‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차…](https://www.donga.com/news/Culture/article/all/20261224/135259683/1) |
-| 5 | 🆕 | s&p 500 | 200+ | 12-24 07:30 | [Trump Warns Semiconductor Ex…](https://news.sbs.co.kr/english/article.do?news_id=N1008907690) |
-| 6 | 🆕 | 암호화폐 | 200+ | 12-24 07:30 | [UAE 실세, 트럼프 가상화폐 사업서 철수…美민주 …](https://www.yna.co.kr/view/AKR20261224002900072) |
-| 7 | 🆕 | 대한민국의 교육부 장관 | 100+ | 12-24 07:30 | [하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인…](https://news.unn.net/news/articleView.html?idxno=603053) |
-| 8 | 🆕 | vix | 500+ | 12-24 07:10 | [VIX Closes 9.63% Lower at 15…](https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245) |
-| 9 | 🆕 | 나스닥 100 | 500+ | 12-24 07:10 | [제프리스, 앤트로픽 '최선호주' 재확인…주가 10%…](https://news.einfomax.co.kr/news/articleView.html?idxno=4451127) |
-| 10 | 🆕 | nvda | 200+ | 12-24 07:00 | ['I Remain Long-Term Bearish …](https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/) |
