@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-28 10:05:29 (KST)**
+> 마지막 업데이트: **2026-12-28 17:07:11 (KST)**
+
+## 🕒 2026-12-28 17:07:11
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 사미자 | 1000+ | 12-28 16:00 | [사미자, 건보료만 연 1440만원…60억 집 탓? …](https://www.chosun.com/entertainments/enter_general/2026/12/28/GIZGINTCMVSDCZDDGNSDMYTDGE/) |
+| 2 | 🆕 | 31기 옥순 | 100+ | 12-28 16:00 | [31기 옥순, 영호와 거짓 결별 폭로 "아파트 해달…](https://www.newsis.com/view/NISX20261228_0003926109) |
+| 3 | 🆕 | 걸스데이 | 1000+ | 12-28 15:40 | [걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 …](https://www.yna.co.kr/view/AKR20261228083700005) |
+| 4 | 🆕 | 유재환 | 500+ | 12-28 15:40 | ['작곡비 사기·강제추행 벌금' 유재환, 또 박명수·…](https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/) |
+| 5 | 🆕 | elle | 200+ | 12-28 15:30 | [Opérée à Bicêtre sans être i…](https://actu.fr/ile-de-france/le-kremlin-bicetre_94043/operee-a-bicetre-sans-etre-interrogee-sur-son-desir-de-grossesse-elle-reclame-pres-de-95-000-euros-a-l-ap-hp_65224240.html) |
+| 6 | 🆕 | 이소정 | 500+ | 12-28 15:20 | [‘지상파 최초 女메인뉴스 앵커’ 이소정, KBS ‘…](https://www.munhwa.com/article/11641632) |
+| 7 | 🆕 | 전쟁 | 1000+ | 12-28 15:20 | [[속보]트럼프 “쿠바 공습, 완전히 성공적”](https://www.khan.co.kr/article/202612281615001) |
+| 8 | 🆕 | 경기도교육감 | 100+ | 12-28 15:20 | [교사는 가르치고, 학생은 성장, 행정은 변화… 경기…](https://gg.newdaily.co.kr/site/data/html/2026/12/27/2026122750082.html) |
+| 9 | 🆕 | 안랩 주가 | 100+ | 12-28 15:20 | [안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배…](https://www.joongang.co.kr/article/25491078) |
+| 10 | 🆕 | 권영선 | 1000+ | 12-28 15:10 | ['제주서 활동' 일렉트릭무드 재즈 피아니스트 권영선…](https://www.yna.co.kr/view/AKR20261228108600005) |
 
 ## 🕒 2026-12-28 10:05:29
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | vix | 500+ | 12-24 07:10 | [VIX Closes 9.63% Lower at 15…](https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245) |
 | 9 | 🆕 | 나스닥 100 | 500+ | 12-24 07:10 | [제프리스, 앤트로픽 '최선호주' 재확인…주가 10%…](https://news.einfomax.co.kr/news/articleView.html?idxno=4451127) |
 | 10 | 🆕 | nvda | 200+ | 12-24 07:00 | ['I Remain Long-Term Bearish …](https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/) |
-
-## 🕒 2026-12-24 04:47:20
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 알나스르 | 200+ | 12-24 03:20 | ['호날두 통산 992골' 알나스르, 알아흘리 3-1…](https://www.jemin.com/news/articleView.html?idxno=854694) |
-| 2 | 🆕 | al nassr | 500+ | 12-24 01:10 | [Licensable picture: Logo of …](https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFXOElOUg) |
-| 3 | 🆕 | 국가보안법 폐지 | 200+ | 12-24 01:10 | - |
-| 4 | 🆕 | 알아흘리 사우디 대 알나스르 | 2000+ | 12-24 00:30 | [[Final]#@Saudi Super Cup: Al…](https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2203677) |
-| 5 | 🆕 | 이언주 | 200+ | 12-24 00:20 | [김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유…](https://www.sisain.co.kr/news/articleView.html?idxno=59018) |
-| 6 | 🆕 | 연세대 | 100+ | 12-24 00:20 | [[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준…](https://www.segye.com/newsView/20261223516523) |
-| 7 | 🆕 | 심형탁 | 200+ | 12-23 23:50 | [심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성…](https://www.donga.com/news/Culture/article/all/20261224/135259692/1) |
-| 8 | 🆕 | 김희애 | 200+ | 12-23 23:40 | [김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디…](https://sports.donga.com/ent/article/all/20261223/135253247/1) |
-| 9 | 🆕 | 제주대 학생회장 | 1000+ | 12-23 22:50 | [제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 …](https://www.jejusori.net/news/articleView.html?idxno=509604) |
-| 10 | 🆕 | 항공 승무원 | 100+ | 12-23 22:50 | - |
