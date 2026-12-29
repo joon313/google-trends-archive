@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-29 04:00:39 (KST)**
+> 마지막 업데이트: **2026-12-29 11:24:24 (KST)**
+
+## 🕒 2026-12-29 11:24:24
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 투자 전략 | 500+ | 12-29 10:20 | [삼전닉스는 빠졌다, 내년 상승 기대되는 주식 TOP…](https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/) |
+| 2 | 🆕 | 팔당대교 | 100+ | 12-29 10:10 | [전국 국도 42.1km 29일부터 개통…팔당~와부 …](https://www.korea.kr/news/policyNewsView.do?newsId=148978835) |
+| 3 | 🆕 | 서울시교육청 | 200+ | 12-29 09:50 | [학생에 유용한 3천747곳 정보…서울교육청 '교육자…](https://www.yna.co.kr/view/AKR20261228145000530) |
+| 4 | 🆕 | 추미애 | 100+ | 12-29 09:50 | [세입 줄고 빚은 급증… 경기도 가용재원, 내후년 1…](https://www.kyeongin.com/article/1777804) |
+| 5 | 🆕 | 재산세 | 200+ | 12-29 09:40 | [동두천시, 군사시설 내 사유지 재산제 혜택 적용](https://www.yna.co.kr/view/AKR20261228058300060) |
+| 6 | 🆕 | 방학 | 200+ | 12-29 09:30 | [평택시, 돌봄서비스 활성화를 위한 소통의 장 마련](https://www.yna.co.kr/view/RPR20261228004400353) |
+| 7 | 🆕 | 송가인 | 200+ | 12-29 09:30 | [진진경·알고보니혼수상태, 송가인 '서울의 달' 리메…](https://www.newspim.com/news/view/20261229000057) |
+| 8 | 🆕 | cj제일제당 | 200+ | 12-29 09:30 | [한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2…](https://www.yna.co.kr/view/AKR20261228039100030) |
+| 9 | 🆕 | 고향사랑기부 | 100+ | 12-29 09:30 | [광주 남구, 고향사랑 기부금 '217억 시대' 활짝](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298258) |
+| 10 | 🆕 | южная корея | 200+ | 12-29 09:30 | [Выстрел за полтора доллара: …](https://military.pravda.ru/news/2468529-south-korea-laser-defense/) |
 
 ## 🕒 2026-12-29 04:00:39
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 강남구 | 200+ | 12-24 19:30 | [서울 아파트값 4주 연속 하락…0.11% 내려 3년…](https://www.jemin.com/news/articleView.html?idxno=854923) |
 | 9 | 🆕 | 수원 kt 대 안양 정관장 | 500+ | 12-24 19:10 | [정관장, kt 제물로 3연패 탈출하고 단독 선두 탈…](https://www.yna.co.kr/view/AKR20261224172600007) |
 | 10 | 🆕 | 김태규 | 100+ | 12-24 19:10 | [극한대치에 멈춘 국회‥'청년고용' 등 민생법 폐기 …](https://imnews.imbc.com/replay/2026/nwdesk/article/10003058_37004.html) |
-
-## 🕒 2026-12-24 14:43:10
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 신현 송 | 200+ | 12-24 13:30 | ["제일 잘한 신현송 왜 찍혔나"…한은 '세종행'에 …](https://www.hankyung.com/article/202612238532i) |
-| 2 | 🆕 | 풍자 | 200+ | 12-24 13:20 | [‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 …](https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/) |
-| 3 | 🆕 | сеул | 100+ | 12-24 13:20 | [Сеул — Самсунг: прогнозы 25 …](https://stavka.tv/matches/basketball/25-12-2026-seoul-sk-knights-samsung-thunders) |
-| 4 | 🆕 | 공무원노동조합연맹 | 2000+ | 12-24 13:20 | [국책은행은 남기고 공제회는 시행령 고쳐 전북으로…민…](https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380072.html) |
-| 5 | 🆕 | 장동혁 | 1000+ | 12-24 13:10 | ['승소' 배현진 "장동혁 지도부에 사법적 사망선고‥…](https://imnews.imbc.com/news/2026/politics/article/10002917_36911.html) |
-| 6 | 🆕 | 삼성중공업 | 500+ | 12-24 12:40 | [경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 …](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363) |
-| 7 | 🆕 | 광주광역시 | 500+ | 12-24 12:40 | [강진-광주고속도로 통행료 구간별 1천100~1천40…](https://www.yna.co.kr/view/AKR20261224063400054) |
-| 8 | 🆕 | 대구 fc | 100+ | 12-24 12:40 | ['K리그1 승격' 대구, 센터백 김강산과 2029년…](https://www.yna.co.kr/view/AKR20261223114300007) |
-| 9 | 🆕 | 강성형 | 200+ | 12-24 12:30 | [‘조던 30점’ 현대건설, IBK기업은행 3-1 제…](https://www.jemin.com/news/articleView.html?idxno=854674) |
-| 10 | 🆕 | chuyển khoản | 200+ | 12-24 12:30 | [Người đàn ông ở Cà Mau chuyể…](https://cafef.vn/nguoi-dan-ong-o-ca-mau-chuyen-khoan-24000000-dong-vao-tai-khoan-mang-ten-hang-ngoc-d-cong-an-ra-soat-xac-minh-giao-dich-188261223133559893.chn) |
