@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-29 18:52:58 (KST)**
+> 마지막 업데이트: **2026-12-30 02:44:13 (KST)**
+
+## 🕒 2026-12-30 02:44:13
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 설현 | 200+ | 12-30 00:30 | [‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로…](https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1) |
+| 2 | 🆕 | ai | 200+ | 12-30 00:10 | [Google says attacker stole c…](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html) |
+| 3 | 🆕 | 종합 부동산 세 | 200+ | 12-29 23:50 | [2027년 넘기면 양도세 수억원 '껑충'…현직 세무…](https://www.hankyung.com/article/202612086790i) |
+| 4 | 🆕 | 김진수 | 200+ | 12-29 23:20 | [동상이몽2_너는 내 운명 : 김진수, 해외 원정에도…](https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438012) |
+| 5 | 🆕 | 감염 | 500+ | 12-29 22:50 | [[단독] 초등학교 집단 감염‥노로바이러스 급속 확산](https://imnews.imbc.com/replay/2026/nwdesk/article/10003723_37004.html) |
+| 6 | 🆕 | 우물 | 100+ | 12-29 22:30 | [김포서 주택 내 우물에 빠진 70대 남성 숨져](https://www.yna.co.kr/view/AKR20261228016600065) |
+| 7 | 🆕 | 영덕군청 | 100+ | 12-29 22:30 | [경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’…](https://www.khan.co.kr/article/202612292037001) |
+| 8 | 🆕 | 장동민 | 100+ | 12-29 22:30 | [장동민, '2026 MBC 방송연예대상' 멀티플레이…](https://www.gukjenews.com/news/articleView.html?idxno=3796081) |
+| 9 | 🆕 | 피싱 | 200+ | 12-29 22:20 | [안랩, 보안 수칙 7가지 공개…"출처 불분명한 링크…](https://www.yna.co.kr/view/AKR20261229029600017) |
+| 10 | 🆕 | 삼성전기 | 10000+ | 12-29 22:00 | [마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 …](https://www.hankyung.com/article/2026122991751) |
 
 ## 🕒 2026-12-29 18:52:58
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 날씨 | 100000+ | 12-25 06:50 | [‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다](https://news.kbs.co.kr/news/view.do?ncd=8747843) |
 | 9 | 🆕 | weather | 2000+ | 12-25 06:50 | [NFL weather report, Texans-E…](https://sports.yahoo.com/nfl/articles/nfl-weather-report-week-16-153300347.html) |
 | 10 | 🆕 | schd | 200+ | 12-25 06:50 | [SCHD: No Longer A Dividend G…](https://seekingalpha.com/article/4979892-schd-no-longer-a-dividend-growth-play) |
-
-## 🕒 2026-12-25 04:25:04
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | roblox | 100+ | 12-25 01:40 | [FTC sues Roblox, alleging it…](https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121) |
-| 2 | 🆕 | fc온라인 | 500+ | 12-25 00:50 | [FC온라인, 서비스 종료 우려에 운영진까지 나섰으나…](https://www.ggilbo.com/news/articleView.html?idxno=1200731) |
-| 3 | 🆕 | 천천히 강렬하게 파트3 | 100+ | 12-24 23:50 | [‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요…](https://www.mediatoday.co.kr/news/articleView.html?idxno=339307) |
-| 4 | 🆕 | 성시경 사랑이 눈에 보이는 것보다 가까이 있음 | 500+ | 12-24 23:40 | [[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들…](https://news.kbs.co.kr/news/view.do?ncd=8747069) |
-| 5 | 🆕 | 에어버스 a321neo | 100+ | 12-24 23:40 | [“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비…](https://www.mk.co.kr/news/business/12242392) |
-| 6 | 🆕 | 소방 | 100+ | 12-24 23:30 | ["국민 생명·재산 지킨다"…전남광주시 새내기 소방관…](https://news.tf.co.kr/read/releasecopy/2405511.htm) |
-| 7 | 🆕 | 서장훈 | 2000+ | 12-24 23:00 | [출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (…](https://sports.donga.com/ent/article/all/20261224/135260512/1) |
-| 8 | 🆕 | 유럽 중앙은행 | 200+ | 12-24 22:50 | [“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속…](https://news.kbs.co.kr/news/view.do?ncd=8747594) |
-| 9 | 🆕 | 중소벤처기업진흥공단 | 100+ | 12-24 22:20 | - |
-| 10 | 🆕 | 이상민 | 20000+ | 12-24 22:10 | [이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 …](https://weekly.khan.co.kr/article/202612241944001) |
