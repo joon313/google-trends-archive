@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-29 11:24:24 (KST)**
+> 마지막 업데이트: **2026-12-29 18:52:58 (KST)**
+
+## 🕒 2026-12-29 18:52:58
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 마이클 버리 | 200+ | 12-29 17:40 | ["AI 거품 이미 터졌다, 하지만…" 마이클 버리의…](https://www.hankyung.com/article/202612297809i) |
+| 2 | 🆕 | 탄핵 | 5000+ | 12-29 17:30 | [[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별…](https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/) |
+| 3 | 🆕 | 대한민국 청와대 | 1000+ | 12-29 17:30 | [장차관급 인사 임명장 수여식](https://www.president.go.kr/photos/president/8je9LYMn) |
+| 4 | 🆕 | 김민수 | 500+ | 12-29 17:10 | [스코틀랜드 뒤흔든 김민수, 손흥민-이강인 잇는 20…](https://www.kyeonggi.com/article/20261228580038) |
+| 5 | 🆕 | 은행 | 1000+ | 12-29 17:00 | [[인사] 신한투자증권](https://www.yna.co.kr/view/AKR20261229122800008) |
+| 6 | 🆕 | 코스피 | 5000+ | 12-29 16:50 | [배당락일임에도 선방…코스피 1.93%, 코스닥 3.…](https://www.yna.co.kr/view/AKR20261229134051008) |
+| 7 | 🆕 | 국민건강보험공단 | 500+ | 12-29 16:40 | [건보공단 직급 부풀려... 8년간 5192억 빼먹었…](https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/) |
+| 8 | 🆕 | 김민 | 1000+ | 12-29 16:30 | [‘동두천 자연인’ 배우 김민, 방송 출연료 1000…](https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/) |
+| 9 | 🆕 | 여군 | 1000+ | 12-29 16:30 | [北 여군, 생리대 없어 천으로 대체…행군 중 민가에…](https://www.dailynk.com/20261229-2/) |
+| 10 | 🆕 | 오상욱 | 200+ | 12-29 16:10 | ['오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨…](https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/) |
 
 ## 🕒 2026-12-29 11:24:24
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 유럽 중앙은행 | 200+ | 12-24 22:50 | [“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속…](https://news.kbs.co.kr/news/view.do?ncd=8747594) |
 | 9 | 🆕 | 중소벤처기업진흥공단 | 100+ | 12-24 22:20 | - |
 | 10 | 🆕 | 이상민 | 20000+ | 12-24 22:10 | [이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 …](https://weekly.khan.co.kr/article/202612241944001) |
-
-## 🕒 2026-12-24 21:50:00
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 해리포터 | 100+ | 12-24 20:40 | [CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행](https://corp.oliveyoung.com/ko/newsroom/press/429) |
-| 2 | 🆕 | cuaca besok | 200+ | 12-24 20:40 | [Hujan Ringan Mendominasi Sum…](https://momsmoney.kontan.co.id/news/hujan-ringan-mendominasi-sumatera-barat-saat-natal-ini-prediksi-cuaca-besok-2512) |
-| 3 | 🆕 | 이재용 | 1000+ | 12-24 20:30 | [자사주 매입 100조면 뭐하나…38조는 삼전닉스 직…](https://www.edaily.co.kr/News/Read?newsId=05054486645681472&mediaCodeNo=257) |
-| 4 | 🆕 | 김재환 | 500+ | 12-24 20:30 | [두산 비FA '역대 최고액'‥곽빈, 내년 연봉 10…](https://imnews.imbc.com/replay/2026/nwdesk/article/10003078_37004.html) |
-| 5 | 🆕 | 김민 | 200+ | 12-24 19:40 | [산불 뛰어든 근육질 배우, 올해 ‘제야의 종’ 울린…](https://www.munhwa.com/article/11641189) |
-| 6 | 🆕 | 농업협동조합 | 500+ | 12-24 19:30 | [세종 이전 대상 오른 예보 노조, 예보위 찾아 "철…](https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html) |
-| 7 | 🆕 | 박성광 | 200+ | 12-24 19:30 | [박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에…](https://www.donga.com/news/Culture/article/all/20261224/135259701/1) |
-| 8 | 🆕 | 강남구 | 200+ | 12-24 19:30 | [서울 아파트값 4주 연속 하락…0.11% 내려 3년…](https://www.jemin.com/news/articleView.html?idxno=854923) |
-| 9 | 🆕 | 수원 kt 대 안양 정관장 | 500+ | 12-24 19:10 | [정관장, kt 제물로 3연패 탈출하고 단독 선두 탈…](https://www.yna.co.kr/view/AKR20261224172600007) |
-| 10 | 🆕 | 김태규 | 100+ | 12-24 19:10 | [극한대치에 멈춘 국회‥'청년고용' 등 민생법 폐기 …](https://imnews.imbc.com/replay/2026/nwdesk/article/10003058_37004.html) |
