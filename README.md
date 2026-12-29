@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-30 02:44:13 (KST)**
+> 마지막 업데이트: **2026-12-30 07:52:30 (KST)**
+
+## 🕒 2026-12-30 07:52:30
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | เอฟเวอร์ตัน พบ แมนซิตี | 100+ | 12-30 06:40 | [การคาดการณ์ผลการแข่งขันระหว่…](https://www.vietnam.vn/th/nhan-dinh-everton-vs-manchester-city-co-hoi-bam-duoi-ngoi-dau) |
+| 2 | 🆕 | 최불암 | 500+ | 12-30 06:30 | [[2026 우리 곁을 떠난 사람들 : 문화]국민배우…](https://www.khan.co.kr/article/202612292044005) |
+| 3 | 🆕 | 사고 | 500+ | 12-30 06:30 | [[사설]‘붕괴 조짐 경시-무단 계획 변경’이 서소문…](https://www.donga.com/news/Opinion/article/all/20261229/135287965/2) |
+| 4 | 🆕 | 의사 | 200+ | 12-30 06:20 | [대한의사협회 홈페이지 해킹..."의사 면허·학력 유…](https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527) |
+| 5 | 🆕 | everton đấu với man city | 200+ | 12-30 06:20 | [Ngoại hạng Anh: Haaland ghi …](https://m.dongqiudi.com/vi/article/100111101) |
+| 6 | 🆕 | 경제 | 500+ | 12-30 06:10 | [“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책…](https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220) |
+| 7 | 🆕 | 세르비아 | 200+ | 12-30 06:10 | [세르비아 폭발 조사에 러 참여?…총리 지명자 "가능…](https://www.yna.co.kr/view/AKR20261230003700081) |
+| 8 | 🆕 | south korea | 100+ | 12-30 06:10 | [South Korea’s foreign adopti…](https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156) |
+| 9 | 🆕 | spurs vs brighton | 100+ | 12-30 06:10 | [Marmoush strikes but Brighto…](https://www.bbc.com/sport/football/live/c9144l1lke20t) |
+| 10 | 🆕 | kia 타이거즈 | 2000+ | 12-30 05:50 | [5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 1…](https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/) |
 
 ## 🕒 2026-12-30 02:44:13
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 탁구 | 1000+ | 12-25 10:00 | [94세에 세계 탁구 준우승… 그런데 요즘 더 좋은 …](https://www.chosun.com/sports/sports_general/2026/12/25/UOEXNDAQHVF7JCXI446XN5MV24/) |
 | 9 | 🆕 | 개 | 1000+ | 12-25 10:00 | [전남광주특별시, 통합 첫해 직원 격려 위한 소통 행…](https://gj.nocutnews.co.kr/news/6627045) |
 | 10 | 🆕 | 해군 부사관 | 1000+ | 12-25 09:50 | [해군 부사관 124명 임관…쌍둥이 자매 동반입대·재…](https://www.yna.co.kr/view/AKR20261224120000052) |
-
-## 🕒 2026-12-25 08:41:23
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 양민혁 | 100+ | 12-25 07:30 | [‘한국인 전멸’ PL에서 또 살아남은 ‘늦깎이 노력…](https://www.footballist.co.kr/news/articleView.html?idxno=218230) |
-| 2 | 🆕 | 음주 운전 | 500+ | 12-25 07:20 | [원주서 음주운전 승용차가 중앙선 넘어 연쇄 충돌…4…](https://www.yna.co.kr/view/AKR20261225013100062) |
-| 3 | 🆕 | 天气 | 500+ | 12-25 07:10 | [布宜诺斯艾利斯的天气：12月25日有暴风雨，圣诞节周末天…](https://noticiasambientales.com/environment-zh/%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E7%9A%84%E5%A4%A9%E6%B0%94%EF%BC%9A12%E6%9C%8825%E6%97%A5%E6%9C%89%E6%9A%B4%E9%A3%8E%E9%9B%A8%EF%BC%8C%E5%9C%A3%E8%AF%9E%E8%8A%82/) |
-| 4 | 🆕 | 박주호 | 500+ | 12-25 07:00 | ['여섯 식구' 박주호♥안나, 조리원 퇴소하자마자 갓…](https://biz.chosun.com/entertainment/enter_general/2026/12/24/MZTDOMJSGY3GEOBSMMYGMYZXG4/) |
-| 5 | 🆕 | 배재정 | 200+ | 12-25 07:00 | [배재정 전 의원, 정당법·정치자금법 위반 벌금형](https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008351) |
-| 6 | 🆕 | 관광버스 | 1000+ | 12-25 07:00 | [강진-광주 고속도로 개통 축하 관광버스 대규모 퍼레…](https://www.yna.co.kr/view/AKR20261224133900054) |
-| 7 | 🆕 | 집 | 100+ | 12-25 07:00 | ['4월 결혼' 이규한, '♥솔비' 결혼 선물 지켰다…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MQ2TSYJTMI4DCZRSME3GMZBXG4/) |
-| 8 | 🆕 | 날씨 | 100000+ | 12-25 06:50 | [‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다](https://news.kbs.co.kr/news/view.do?ncd=8747843) |
-| 9 | 🆕 | weather | 2000+ | 12-25 06:50 | [NFL weather report, Texans-E…](https://sports.yahoo.com/nfl/articles/nfl-weather-report-week-16-153300347.html) |
-| 10 | 🆕 | schd | 200+ | 12-25 06:50 | [SCHD: No Longer A Dividend G…](https://seekingalpha.com/article/4979892-schd-no-longer-a-dividend-growth-play) |
