@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-31 03:27:51 (KST)**
+> 마지막 업데이트: **2026-12-31 08:54:58 (KST)**
+
+## 🕒 2026-12-31 08:54:58
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 수수료 | 100+ | 12-31 07:50 | [새해부터 보험설계사 수수료 4년 분급…계약 유지율 …](https://www.yna.co.kr/view/AKR20261230093200002) |
+| 2 | 🆕 | 대장-홍대선 | 500+ | 12-31 07:50 | [인천계양에서 서울 홍대까지 29분…대장홍대선 연장 …](https://news.kbs.co.kr/news/view.do?ncd=8750700) |
+| 3 | 🆕 | 2027년 띠 | 100+ | 12-31 07:40 | [2027년 대박띠   2027년 원숭이띠 운세, 2…](https://contents.premium.naver.com/moneys/cheonmyeonggak/contents/261222030042677li) |
+| 4 | 🆕 | klasemen manchester united f.c. vs sunderland | 100+ | 12-31 07:40 | - |
+| 5 | 🆕 | 기초노령연금 | 500+ | 12-31 07:30 | [“혹시 우리 부모님도?”…노령연금 안 찾아가면 0원…](https://news.kbs.co.kr/news/view.do?ncd=8749219) |
+| 6 | 🆕 | ลำดับของ แมนยู พบ ซันเดอร์แลนด์ | 1000+ | 12-31 07:30 | [อาร์เซนอลนำตาราง แมนเชสเตอร์…](https://m.dongqiudi.com/th/news/551630) |
+| 7 | 🆕 | 롯데마트 | 100+ | 12-31 07:30 | [한우·대게 반값…이마트, 새해 첫 ‘고래잇 페스타’…](https://zdnet.co.kr/view/?no=20261229165824) |
+| 8 | 🆕 | vix | 200+ | 12-31 07:30 | [Wall Street's 'Fear Gauge' j…](https://m.economictimes.com/world/business/wall-streets-fear-gauge-just-fell-to-its-lowest-since-september-what-the-vix-is-and-why-calm-markets-can-turn-quickly/articleshow/137081678.cms) |
+| 9 | 🆕 | 제시 린가드 | 200+ | 12-31 07:20 | ['FC서울 관심' 린가드, 결국 FA 임박! 계약 …](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553825440) |
+| 10 | 🆕 | 알렉산더 왕 | 500+ | 12-31 07:20 | [메타 AI 수장 "인간은 저능‥빅테크는 인류 골수 …](https://imnews.imbc.com/news/2026/world/article/10004142_36925.html) |
 
 ## 🕒 2026-12-31 03:27:51
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 음악회 | 200+ | 12-26 09:00 | [베토벤으로 채우는 1년…울산시향의 2027년 공연[…](https://www.sedaily.com/article/20130555) |
 | 9 | 🆕 | 야구 | 5000+ | 12-26 08:50 | [딘딘 잡는 '06년생 슈스' 등장…박재현, '1박 …](https://www.chosun.com/entertainments/broadcast/2026/12/25/GY3WIYZUMZRTKOBZG44DMOJQMI/) |
 | 10 | 🆕 | 대전광역시 | 200+ | 12-26 08:50 | - |
-
-## 🕒 2026-12-26 07:12:26
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 재난지원금 | 2000+ | 12-26 04:10 | [일조량 부족…시설 재배 작물도 직격탄](https://news.kbs.co.kr/news/view.do?ncd=8747698) |
-| 2 | 🆕 | nba | 200+ | 12-26 03:10 | [Victor Wembanyama plays Grin…](https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/) |
-| 3 | 🆕 | 뉴욕 대 샌안토니오 | 500+ | 12-26 02:10 | [‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93…](https://www.jemin.com/news/articleView.html?idxno=855222) |
-| 4 | ▼3 | 삼성전기 | 200+ | 12-26 00:20 | [브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '…](https://www.thelec.kr/news/articleView.html?idxno=67378) |
-| 5 | ▼3 | 이선민 | 100+ | 12-26 00:00 | ["모발 이식 5일차" 이선민, 모자 탈출→구성환도 …](https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/) |
-| 6 | ▼3 | 대한민국 | 200+ | 12-25 23:50 | - |
-| 7 | 🆕 | 리사 | 1000+ | 12-25 23:40 | [무엇이든 해줄지니 - 비서진 : 이서진×김광규, 리…](https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485226017) |
-| 8 | ▼4 | 임혜인 | 200+ | 12-25 23:20 | [임혁필 딸 임혜인, 서울예대 수시 합격.."재수하며…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/) |
-| 9 | ▼4 | 배준호 | 200+ | 12-25 22:30 | [EPL, 5대 축구 리그 중 유일하게 크리스마스에도…](https://www.donga.com/news/Inter/article/all/20261225/135266433/1) |
-| 10 | 🆕 | 천천히 강렬 하게 | 100+ | 12-25 22:30 | [김국희, '천천히 강렬하게'서 제인킴→'크로스 2'…](https://www.jemin.com/news/articleView.html?idxno=855226) |
