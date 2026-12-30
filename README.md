@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-30 20:05:54 (KST)**
+> 마지막 업데이트: **2026-12-31 03:27:51 (KST)**
+
+## 🕒 2026-12-31 03:27:51
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 의료 | 100+ | 12-31 01:20 | [내년 2월부터 동네의원 10분 진료에 심층진료수가……](https://www.medigatenews.com/news/3668738599) |
+| 2 | 🆕 | new year's eve | 1000+ | 12-31 00:20 | [New Year's Eve 2026: Where t…](https://www.tampabay28.com/news/region-hillsborough/new-years-eve-2026-where-to-celebrate-watch-fireworks-across-tampa-bay) |
+| 3 | 🆕 | 새해 전야 | 20000+ | 12-31 00:00 | [형형색색의 황홀한 새해맞이 색종이](https://mobile.newsis.com/photo_view.html?pict_id=NISI20261230_0002336254&pID=1&cID=&sID=1&type=photoMain&idx=2) |
+| 4 | 🆕 | 사찰 | 500+ | 12-30 23:50 | [산속 사찰에 3억원 마이바흐, ‘무소유’ 주지스님 …](https://www.donga.com/news/Inter/article/all/20261230/135294695/2) |
+| 5 | 🆕 | 올리브영 | 1000+ | 12-30 23:50 | [CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행](https://corp.oliveyoung.com/ko/newsroom/press/429) |
+| 6 | 🆕 | 시그널 | 100+ | 12-30 23:50 | [조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 …](https://www.yna.co.kr/view/AKR20261229036800005) |
+| 7 | 🆕 | 한양증권 | 100+ | 12-30 23:10 | - |
+| 8 | 🆕 | 고독사 | 100+ | 12-30 22:50 | [고독사 4000명 처음 넘어, 하루 11명꼴…506…](https://www.donga.com/news/Society/article/all/20261230/135292105/1) |
+| 9 | 🆕 | lck | 100+ | 12-30 22:40 | [Dplus KIA's Independent Sale…](https://news.sbs.co.kr/english/article.do?news_id=N1008917217) |
+| 10 | 🆕 | 비상식량 | 100+ | 12-30 22:20 | [청와대 “디지털 재난 대비 비상식량 비축 권고할 상…](https://news.kbs.co.kr/news/view.do?ncd=8750922) |
 
 ## 🕒 2026-12-30 20:05:54
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | ▼4 | 임혜인 | 200+ | 12-25 23:20 | [임혁필 딸 임혜인, 서울예대 수시 합격.."재수하며…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/) |
 | 9 | ▼4 | 배준호 | 200+ | 12-25 22:30 | [EPL, 5대 축구 리그 중 유일하게 크리스마스에도…](https://www.donga.com/news/Inter/article/all/20261225/135266433/1) |
 | 10 | 🆕 | 천천히 강렬 하게 | 100+ | 12-25 22:30 | [김국희, '천천히 강렬하게'서 제인킴→'크로스 2'…](https://www.jemin.com/news/articleView.html?idxno=855226) |
-
-## 🕒 2026-12-26 02:34:11
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 삼성전기 | 100+ | 12-26 00:20 | [[단독] 삼성전기, 부산 MLCC 공장에 8000억…](https://www.hankyung.com/article/202612251927i) |
-| 2 | 🆕 | 이선민 | 100+ | 12-26 00:00 | ["모발 이식 5일차" 이선민, 모자 탈출→구성환도 …](https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/) |
-| 3 | 🆕 | 대한민국 | 200+ | 12-25 23:50 | - |
-| 4 | 🆕 | 임혜인 | 200+ | 12-25 23:20 | [임혁필 딸 임혜인, 서울예대 수시 합격.."재수하며…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/) |
-| 5 | 🆕 | 배준호 | 200+ | 12-25 22:30 | [EPL, 5대 축구 리그 중 유일하게 크리스마스에도…](https://www.donga.com/news/Inter/article/all/20261225/135266433/1) |
-| 6 | 🆕 | 시가총액 | 1000+ | 12-25 22:20 | [앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격](https://www.yna.co.kr/view/AKR20261225005300009) |
-| 7 | 🆕 | 너의 그라운드 | 200+ | 12-25 22:20 | [‘너의 그라운드’ 한효주·공명, 13년 만에 재회한…](https://www.jemin.com/news/articleView.html?idxno=855097) |
-| 8 | 🆕 | 성시경 | 200+ | 12-25 22:20 | [신승훈 X 성시경 - Silver Bells   K…](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480) |
-| 9 | 🆕 | 미디어오늘 | 100+ | 12-25 22:20 | [조국 "탄핵철회 주장은 비겁 그 자체‥조희대 헌법 …](https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html) |
-| 10 | 🆕 | 전북 현대 모터스 fc | 200+ | 12-25 22:10 | ['왼발 스페셜리스트' 이영재, 평생의 동반자 만났다…](https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/) |
