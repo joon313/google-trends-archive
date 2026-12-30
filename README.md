@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-30 12:16:12 (KST)**
+> 마지막 업데이트: **2026-12-30 20:05:54 (KST)**
+
+## 🕒 2026-12-30 20:05:54
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 미스터트롯4 | 2000+ | 12-30 19:00 | ['미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 …](https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/) |
+| 2 | 🆕 | 노무현 | 200+ | 12-30 19:00 | [김상욱 "노무현 대통령 만든 것은 국민, 이게 진짜…](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298416) |
+| 3 | 🆕 | 울산 현대모비스 대 대구 한국가스공사 | 1000+ | 12-30 18:50 | - |
+| 4 | 🆕 | 스포츠 | 100+ | 12-30 18:50 | [스포츠토토, '슛포베러' 기부금 4천만원 K리그어시…](https://www.yna.co.kr/view/AKR20261230085600007) |
+| 5 | 🆕 | 노태문 | 100+ | 12-30 18:50 | ["삼성전자 급락하자 6억어치 사더니"...자사주 올…](https://www.fnnews.com/news/202612301032416450) |
+| 6 | 🆕 | 이정현 검찰 총장 | 2000+ | 12-30 18:20 | [이정현, '공소취소 포석' 논란에 "국민 눈높이 맞…](https://imnews.imbc.com/news/2026/society/article/10004281_36918.html) |
+| 7 | 🆕 | 김태희 | 2000+ | 12-30 18:00 | [비·김태희 부부도 당한 '청담동 50억 깡통전세'……](https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122900833.html) |
+| 8 | 🆕 | 보스턴 다이내믹스 | 500+ | 12-30 18:00 | [[단독] 보스턴다이내믹스, 내년 초 유상증자 추진……](https://www.hankyung.com/article/202612301460i) |
+| 9 | 🆕 | 김경화 | 100+ | 12-30 18:00 | [자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄…](https://www.mk.co.kr/news/hot-issues/12245721) |
+| 10 | 🆕 | 이태석 | 200+ | 12-30 17:50 | ['이을용 아들' 이태석, 수원 이적…유럽행 1년 만…](https://www.yna.co.kr/view/AKR20261230162900007) |
 
 ## 🕒 2026-12-30 12:16:12
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 성시경 | 200+ | 12-25 22:20 | [신승훈 X 성시경 - Silver Bells   K…](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480) |
 | 9 | 🆕 | 미디어오늘 | 100+ | 12-25 22:20 | [조국 "탄핵철회 주장은 비겁 그 자체‥조희대 헌법 …](https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html) |
 | 10 | 🆕 | 전북 현대 모터스 fc | 200+ | 12-25 22:10 | ['왼발 스페셜리스트' 이영재, 평생의 동반자 만났다…](https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/) |
-
-## 🕒 2026-12-25 19:57:36
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 민생회복 소비쿠폰 | 1000+ | 12-25 18:50 | [울산 동구, 정부 평가 2건서 재정 인센티브 2억원…](https://www.yna.co.kr/view/AKR20261224104000057) |
-| 2 | 🆕 | 삼전동 화재 | 500+ | 12-25 18:40 | [[속보] 오후 4시 26분 신고 접수…"검은 연기 …](https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG) |
-| 3 | 🆕 | harry potter | 100+ | 12-25 18:40 | [How to Watch HBO Max’s New ‘…](https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/) |
-| 4 | 🆕 | 크로스2 | 100+ | 12-25 18:30 | [차인표, 24년차 윤경호에 "신인인 줄"…'무례' …](https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/) |
-| 5 | 🆕 | 채소 | 500+ | 12-25 18:10 | [채소 많이 먹으면 혈압 낮아지는 이유 찾았다](https://zdnet.co.kr/view/?no=20261225120836) |
-| 6 | 🆕 | 더불어민주당 | 100+ | 12-25 18:10 | [민주 이건태 "전남대는 좀 다를 줄‥만나서 얘기하고…](https://imnews.imbc.com/news/2026/politics/article/10003151_36911.html) |
-| 7 | 🆕 | 제이크 폴 | 200+ | 12-25 17:50 | [“지면 은퇴“ 복싱 유튜버 복서 제이크 폴, 복귀전…](https://www.donga.com/news/Inter/article/all/20261225/135266245/1) |
-| 8 | 🆕 | 가요대전 라인업 | 500+ | 12-25 17:30 | [2026 SBS 가요대전 30th 2회 다시보기 :…](https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611) |
-| 9 | 🆕 | sbs | 500+ | 12-25 17:20 | ["Taxi Flew Through the Air".…](https://news.sbs.co.kr/english/article.do?news_id=N1008909894) |
-| 10 | 🆕 | 넷플릭스 | 5000+ | 12-25 17:00 | [시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, …](https://www.mediatoday.co.kr/news/articleView.html?idxno=339339) |
