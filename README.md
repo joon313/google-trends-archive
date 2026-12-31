@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-31 14:13:19 (KST)**
+> 마지막 업데이트: **2026-12-31 22:12:05 (KST)**
+
+## 🕒 2026-12-31 22:12:05
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 전소영 | 500+ | 12-31 21:00 | [신동엽, 올해의 예능인상 수상!](https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450633) |
+| 2 | 🆕 | 하이마트 | 200+ | 12-31 21:00 | [롯데하이마트, 빚 줄여도 재무 회복은 아직…영업권 …](https://v.daum.net/v/Qqmns6Kp8X) |
+| 3 | 🆕 | sbs | 200+ | 12-31 21:00 | [[Photo] Kim Hyeyoon takes ca…](https://biz.chosun.com/en/en-photo-ent/2026/12/31/JEUOIJPHHFEAFOOBZ3UG4AC36A/) |
+| 4 | 🆕 | 웨이브 | 200+ | 12-31 21:00 | ['무한상사-하와수 네버다이' 내일(31일) 공개…박…](http://www.jemin.com/news/articleView.html?idxno=856366) |
+| 5 | 🆕 | 남궁민 | 200+ | 12-31 20:50 | [박기웅♥진세연, 동하♥정민아 베스트 커플상 수상! …](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC11&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911) |
+| 6 | 🆕 | 송중기 | 200+ | 12-31 20:50 | [XIA(김준수) 축하무대   KBS 261231 방…](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911) |
+| 7 | 🆕 | 박철민 | 200+ | 12-31 20:40 | [박철민, 치매 투병 모친 떠나보냈다…향년 91세](https://www.mk.co.kr/news/hot-issues/12247227) |
+| 8 | 🆕 | 서강준 | 100+ | 12-31 20:30 | [‘결혼 연기’ 하니, 레드카펫서 제대로 ‘꽈당’..…](https://biz.chosun.com/entertainment/enter_general/2026/12/31/GZSDMY3BG4YWMNBYMU3DMZTGG4/) |
+| 9 | 🆕 | kick | 200+ | 12-31 20:20 | [Greene says Trump has ‘blown…](https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/) |
+| 10 | 🆕 | 김태효 | 200+ | 12-31 20:10 | ['계엄 정당화 메시지' 김태효 前안보실 차장에 징역…](https://www.yna.co.kr/view/AKR20261230114700004) |
 
 ## 🕒 2026-12-31 14:13:19
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 승무원 | 200+ | 12-26 22:00 | [[길따라] "마일리지 표가 이렇게 많아?"…아시아나…](https://www.yna.co.kr/view/AKR20261225056000805) |
 | 9 | 🆕 | แอสตันวิลลา พบ ลีดส์ | 200+ | 12-26 22:00 | [พรีเมียร์ลีก: ชนะ 120 นัดใน …](https://m.dongqiudi.com/th/article/100106363) |
 | 10 | 🆕 | kbs | 200+ | 12-26 21:40 | [Shiho Yano, Lee Sedol and 2 …](https://biz.chosun.com/en/en-entertainment/2026/12/26/2J3OYAOTABHVLBEGKK2VBGQICA/) |
-
-## 🕒 2026-12-26 17:54:53
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 오산시장 | 200+ | 12-26 16:40 | [[강대웅의 정문일침(頂門一鍼)] 조용호 시장, 민생…](https://www.ajunews.com/view/20261225185121673) |
-| 2 | 🆕 | 고우림 | 500+ | 12-26 16:30 | [고우림, 댄스 챌린지 도전…“아내 김연아에게 비밀로…](https://www.mk.co.kr/news/broadcasting-service/12243113) |
-| 3 | 🆕 | jyp 엔터테인먼트 | 500+ | 12-26 16:30 | [스트레이 키즈, 첫 솔로 앨범 트랙리스트 공개..‘…](https://biz.chosun.com/entertainment/enter_general/2026/12/25/GYZDOOJRGZQWKYJQMQZTMZLCG4/) |
-| 4 | 🆕 | 김성원 | 100+ | 12-26 16:20 | [2차 공공기관 이전 여야 대립‥"전면 재검토"·"방…](https://imnews.imbc.com/news/2026/politics/article/10003283_36911.html) |
-| 5 | 🆕 | 수원 kt 대 부산 kcc | 1000+ | 12-26 16:10 | [‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이…](https://sports.khan.co.kr/article/202612261624003) |
-| 6 | 🆕 | 성리 | 500+ | 12-26 16:00 | [김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역…](https://www.jnilbo.com/news/articleView.html?idxno=90000098434) |
-| 7 | 🆕 | 미확인비행체 | 1000+ | 12-26 15:50 | [한반도 서해상에 UFO?···미군이 포착한 의문의 …](https://www.khan.co.kr/article/202612261007001) |
-| 8 | 🆕 | 필리버스터 | 500+ | 12-26 15:50 | [정점식, 이 대통령 '필버 철회' 요청 일축‥"염치…](https://imnews.imbc.com/news/2026/politics/article/10003288_36911.html) |
-| 9 | 🆕 | 스테픈 커리 | 100+ | 12-26 15:40 | ['커리 통산 2만7000점·32점' 골든스테이트, …](https://www.jemin.com/news/articleView.html?idxno=854904) |
-| 10 | 🆕 | 소비 | 200+ | 12-26 15:30 | [회 4점 남기고 "환불해달라"…사장님들 속 터지는 …](https://www.hankyung.com/article/202612239164i) |
