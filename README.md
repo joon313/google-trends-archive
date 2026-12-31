@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2026-12-31 22:12:05 (KST)**
+> 마지막 업데이트: **2027-01-01 05:33:57 (KST)**
+
+## 🕒 2027-01-01 05:33:57
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 넥슨 | 100+ | 01-01 04:10 | [[2027 it피플] 강대현 ‘던파’ 살리기, 이승…](https://it.chosun.com/news/articleView.html?idxno=3000000004270) |
+| 2 | 🆕 | new year's day | 1000+ | 01-01 01:10 | [Is Costco closed on New Year…](https://nypost.com/2026/12/31/lifestyle/is-costco-open-on-new-years-eve-store-hours-at-walmart-trader-joes-more-revealed/) |
+| 3 | 🆕 | 새해 첫날 | 200000+ | 01-01 00:50 | [새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도](https://www.donga.com/news/Society/article/all/20261231/135300750/2) |
+| 4 | 🆕 | 주가 | 2000+ | 01-01 00:30 | [中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류…](https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/) |
+| 5 | 🆕 | 멜론 | 200+ | 01-01 00:30 | [음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 …](https://www.mk.co.kr/news/hot-issues/12246671) |
+| 6 | 🆕 | 이상미 | 1000+ | 01-01 00:20 | - |
+| 7 | 🆕 | 이찬원 | 200+ | 01-01 00:20 | [마스터 예심 眞에 권태하... 장르 파괴 "국보급 …](https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/) |
+| 8 | 🆕 | 디스패치 | 1000+ | 01-01 00:10 | [뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추…](https://www.mk.co.kr/news/entertain/12246832) |
+| 9 | 🆕 | 이도현 | 100+ | 01-01 00:10 | [이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영…](https://www.ytn.co.kr/_sn/0117_202612291048505961) |
+| 10 | 🆕 | 황정음 | 2000+ | 01-01 00:00 | [황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으…](https://www.sedaily.com/article/20133108) |
 
 ## 🕒 2026-12-31 22:12:05
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 군함 | 200+ | 12-27 00:30 | [주유엔 미 대사 "쿠바 정권 고립돼‥존립 기반 붕괴…](https://imnews.imbc.com/news/2026/world/article/10003338_36925.html) |
 | 9 | 🆕 | 임종훈 | 200+ | 12-27 00:10 | [세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진…](https://www.donga.com/news/Sports/article/all/20261226/135269279/1) |
 | 10 | 🆕 | 셀틱 대 머더웰 | 500+ | 12-26 23:40 | [셀틱, 머더웰과 1-1 무승부…막판 동점골 허용](https://news.jkn.co.kr/post/1199223) |
-
-## 🕒 2026-12-27 00:32:46
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 입스위치 대 브렌트퍼드 | 200+ | 12-26 23:20 | [[오피셜] 3151억 쓰고도 10경기 무승→19위 …](https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-3151%E1%84%8B%E1%85%A5%E1%86%A8-%E1%84%8A%E1%85%B3%E1%84%80%E1%85%A9%E1%84%83%E1%85%A9-10%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E2%86%9219%E1%84%8B%E1%85%B1-%E1%84%8E%E1%85%AE%E1%84%85%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%8C%E1%85%A1--%E1%84%92%E1%85%AA%E1%86%BC%E1%84%92%E1%85%B4%E1%84%8E%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%B3%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B5%E1%86%AF-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%AE%E1%84%8B%E1%85%B5%E1%86%B7-%E1%84%87%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%B5%E1%86%AF/blt13ef5b17513e5bed) |
-| 2 | 🆕 | 울브스 대 스완지 시티 | 1000+ | 12-26 23:10 | [Wolverhampton Wanderers v Sw…](https://www.bbc.com/sport/football/live/cmrrr5l497v4t) |
-| 3 | 🆕 | 박주민 | 500+ | 12-26 23:10 | [국회, 조희대 업추비 등 의혹 정조준‥24개 항목 …](https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html) |
-| 4 | 🆕 | xrp | 200+ | 12-26 23:10 | [A proposal would burn 30.8 b…](https://pluang.com/en/news-feed/usulan-pembakaran-30-8-miliar-xrp-milik-ripple) |
-| 5 | 🆕 | 토트넘 대 본머스 | 10000+ | 12-26 23:00 | [6861억원 가까이 쓰고도 모자란다고?…토트넘 데제…](https://sports.khan.co.kr/article/202612261114003) |
-| 6 | 🆕 | 죽음 | 200+ | 12-26 22:50 | [그것이 알고싶다 : [12월 26일 예고] 나체 폭…](https://programs.sbs.co.kr/culture/unansweredquestions/clip/55073/22000641698) |
-| 7 | 🆕 | pss vs persija jakarta | 100+ | 12-26 22:20 | - |
-| 8 | 🆕 | 승무원 | 200+ | 12-26 22:00 | [[길따라] "마일리지 표가 이렇게 많아?"…아시아나…](https://www.yna.co.kr/view/AKR20261225056000805) |
-| 9 | 🆕 | แอสตันวิลลา พบ ลีดส์ | 200+ | 12-26 22:00 | [พรีเมียร์ลีก: ชนะ 120 นัดใน …](https://m.dongqiudi.com/th/article/100106363) |
-| 10 | 🆕 | kbs | 200+ | 12-26 21:40 | [Shiho Yano, Lee Sedol and 2 …](https://biz.chosun.com/en/en-entertainment/2026/12/26/2J3OYAOTABHVLBEGKK2VBGQICA/) |
