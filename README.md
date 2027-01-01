@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2027-01-01 05:33:57 (KST)**
+> 마지막 업데이트: **2027-01-01 10:40:50 (KST)**
+
+## 🕒 2027-01-01 10:40:50
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 어벤져 스 둠스 데이 | 100+ | 01-01 09:30 | ['어벤져스: 둠스데이' 500만명 돌파…작년 개봉작…](https://www.yna.co.kr/view/AKR20270101026000005) |
+| 2 | 🆕 | 인천국제공항 | 100+ | 01-01 09:30 | [과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서…](https://www.mk.co.kr/news/society/12247481) |
+| 3 | 🆕 | 김준수 | 1000+ | 01-01 09:20 | [XIA(김준수) 축하무대   KBS 261231 방…](https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911) |
+| 4 | 🆕 | 올림픽선수기자촌아파트 | 100+ | 01-01 09:20 | [올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 …](https://www.mk.co.kr/news/realestate/12246908) |
+| 5 | 🆕 | lg ai 연구원 | 100+ | 01-01 08:50 | [[단독]LG CNS 등 LG 4개 계열사, 입사지원…](https://www.donga.com/news/Economy/article/all/20261231/135300421/1) |
+| 6 | 🆕 | 용암 | 2000+ | 01-01 08:40 | [[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관…](https://news.kbs.co.kr/news/view.do?ncd=8751456) |
+| 7 | 🆕 | 휴머노이드 | 100+ | 01-01 08:30 | [애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 3…](https://www.aitimes.com/news/articleView.html?idxno=219017) |
+| 8 | 🆕 | 철도 | 1000+ | 01-01 08:20 | [추미애 지사 “도민의 소망 이루는 것이 가장 값진 …](https://www.incheonilbo.com/news/articleView.html?idxno=1340610) |
+| 9 | 🆕 | 한화 이글스 | 1000+ | 01-01 08:20 | [KBO 출신 외인, 대만행 러시 이어진다! '前 한…](https://www.mt.co.kr/sports/2026/12/31/2026123023180649308) |
+| 10 | 🆕 | 전북 현대 모터스 fc | 500+ | 01-01 08:20 | [해외 진출 고민한 김진규, 전북에 남는다…재계약 합…](https://www.yna.co.kr/view/AKR20261231166900007) |
 
 ## 🕒 2027-01-01 05:33:57
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 김종국 | 2000+ | 12-27 05:20 | [김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에…](https://www.mk.co.kr/news/broadcasting-service/12243408) |
 | 9 | 🆕 | newcastle vs man city | 500+ | 12-27 05:20 | [Newcastle 1-2 Man City: City…](https://www.bbc.com/sport/football/live/cm200679g4e5t) |
 | 10 | 🆕 | 풀럼 대 브라이턴 & 호브 앨비언 fc | 200+ | 12-27 03:50 | [Fulham 0-4 Brighton: Hinshel…](https://www.bbc.com/sport/football/live/cmx22kxzd1z9t) |
-
-## 🕒 2026-12-27 04:43:26
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | hull vs liverpool | 100+ | 12-27 03:20 | [Preview: Hull City vs Liverp…](https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html) |
-| 2 | 🆕 | 에버튼 대 선덜랜드 순위 | 500+ | 12-27 02:10 | [데이비드 모예스, 에버턴 최다 경기 감독에게 아직 …](https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/) |
-| 3 | 🆕 | 엄지성 | 100+ | 12-27 02:10 | ['엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 …](https://www.jemin.com/news/articleView.html?idxno=855368) |
-| 4 | 🆕 | 헐 시티 대 리버풀 | 5000+ | 12-27 01:40 | ['출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌…](https://www.sportschosun.com/football/2026-12-24/202612240100142630010614) |
-| 5 | 🆕 | 레스터 시티 대 afc 윔블던 | 100+ | 12-27 01:40 | [Leicester City 4-1 AFC Wimbl…](https://www.bbc.com/sport/football/live/cqgllk27kle6t) |
-| 6 | 🆕 | 기사 | 500+ | 12-27 01:00 | [서해안고속도로 고창 대산휴게소 인근서 눈길 차량 추…](https://news.kbs.co.kr/news/view.do?ncd=8748841) |
-| 7 | 🆕 | 웨스트 햄 대 노리치 시티 | 200+ | 12-27 00:50 | [웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 …](https://m.dongqiudi.com/ko/live/4563776) |
-| 8 | 🆕 | 군함 | 200+ | 12-27 00:30 | [주유엔 미 대사 "쿠바 정권 고립돼‥존립 기반 붕괴…](https://imnews.imbc.com/news/2026/world/article/10003338_36925.html) |
-| 9 | 🆕 | 임종훈 | 200+ | 12-27 00:10 | [세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진…](https://www.donga.com/news/Sports/article/all/20261226/135269279/1) |
-| 10 | 🆕 | 셀틱 대 머더웰 | 500+ | 12-26 23:40 | [셀틱, 머더웰과 1-1 무승부…막판 동점골 허용](https://news.jkn.co.kr/post/1199223) |
