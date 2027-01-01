@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2027-01-01 10:40:50 (KST)**
+> 마지막 업데이트: **2027-01-01 17:55:21 (KST)**
+
+## 🕒 2027-01-01 17:55:21
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 대한민국의 국회의장 | 100+ | 01-01 16:50 | - |
+| 2 | 🆕 | 장동혁 | 500+ | 01-01 16:30 | [장동혁 "한동훈 반드시 재징계‥오세훈, 뭘 통합하자…](https://imnews.imbc.com/news/2027/politics/article/10004644_36911.html) |
+| 3 | 🆕 | 김밥 | 1000+ | 01-01 16:20 | [서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.…](https://www.yna.co.kr/view/AKR20261230022800030) |
+| 4 | 🆕 | 대동모빌리티 | 200+ | 01-01 16:20 | [‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 …](https://stock.mk.co.kr/news/view/1226272) |
+| 5 | 🆕 | 울산 현대모비스 대 서울 sk | 1000+ | 01-01 16:10 | [[사진] 고유찬, 프림보다 빠르다](https://biz.chosun.com/sports/sports_photo/2027/01/01/MZRGIYJWMUYTQYZRGZQWGMBXHA/) |
+| 6 | 🆕 | 엘니뇨 | 1000+ | 01-01 15:50 | [전 세계로 날아든 ‘기후청구서’…무너지는 1.5도](https://d.kbs.co.kr/news/view?newsCode=8752785) |
+| 7 | 🆕 | 사고 | 2000+ | 01-01 15:40 | [새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경…](https://www.yna.co.kr/view/AKR20270101054051062) |
+| 8 | 🆕 | 이승엽 | 1000+ | 01-01 15:40 | [두산 감독 사퇴→日 요미우리 코치→1년 만에 결별……](https://www.chosun.com/sports/baseball/2027/01/01/MEYWENTGGQ3GKNTEGBRWMMLFHE/) |
+| 9 | 🆕 | 청년문화패스 | 500+ | 01-01 15:40 | [전주시, 청년 문화 활동비·응시료 등 지원 확대](https://news.kbs.co.kr/news/view.do?ncd=8752700) |
+| 10 | 🆕 | 유시은 | 200+ | 01-01 15:20 | [‘솔로지옥’ 첫 부부 탄생…이관희·유시은, 올해 결…](https://www.mk.co.kr/news/hot-issues/12247727) |
 
 ## 🕒 2027-01-01 10:40:50
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | 하계 올림픽 탁구 혼합 복식 | 500+ | 12-27 10:00 | [세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진…](https://www.donga.com/news/Sports/article/all/20261226/135269279/1) |
 | 9 | 🆕 | 폭음 | 100+ | 12-27 09:50 | [술, 자주 조금? 가끔 많이?…"둘 다 나쁘지만 굳…](https://www.yna.co.kr/view/AKR20261225023000530) |
 | 10 | 🆕 | 박정우 | 5000+ | 12-27 09:40 | ["보여드리겠다" 199일 첫 1군 완주, 백업청산 …](https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/) |
-
-## 🕒 2026-12-27 08:05:24
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 예금 | 500+ | 12-27 07:00 | [은행권 정기예금 금리 줄인상…"시장금리 상승 반영"…](https://stock.mk.co.kr/news/view/1156658) |
-| 2 | 🆕 | 김영철 | 2000+ | 12-27 06:50 | [주식·코인 “잘 안 한다”던 김영철, 6억1000만…](https://www.segye.com/newsView/20261218509655) |
-| 3 | 🆕 | นิวคาสเซิล พบ แมนซิตี | 100+ | 12-27 06:50 | [พรีเมียร์ลีก: หมุดหมาย: เฌเร…](https://m.dongqiudi.com/th/article/100106879) |
-| 4 | 🆕 | newcastle đấu với man city | 100+ | 12-27 06:50 | [Kết quả bóng đá Newcastle - …](https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html) |
-| 5 | 🆕 | 인도 | 500+ | 12-27 06:40 | [Ousted PM Sheikh Hasina vows…](https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return) |
-| 6 | 🆕 | 대구신문 | 1000+ | 12-27 06:20 | - |
-| 7 | 🆕 | 맨체스터 유나이티드 fc | 200+ | 12-27 05:50 | [[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나…](https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/) |
-| 8 | 🆕 | 김종국 | 2000+ | 12-27 05:20 | [김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에…](https://www.mk.co.kr/news/broadcasting-service/12243408) |
-| 9 | 🆕 | newcastle vs man city | 500+ | 12-27 05:20 | [Newcastle 1-2 Man City: City…](https://www.bbc.com/sport/football/live/cm200679g4e5t) |
-| 10 | 🆕 | 풀럼 대 브라이턴 & 호브 앨비언 fc | 200+ | 12-27 03:50 | [Fulham 0-4 Brighton: Hinshel…](https://www.bbc.com/sport/football/live/cmx22kxzd1z9t) |
