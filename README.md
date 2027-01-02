@@ -1,6 +1,20 @@
 # 📈 Google 트렌드 한국 급상승 검색어 아카이브
 
-> 마지막 업데이트: **2027-01-02 07:45:27 (KST)**
+> 마지막 업데이트: **2027-01-02 12:06:15 (KST)**
+
+## 🕒 2027-01-02 12:06:15
+| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | 🆕 | 광명시 | 100+ | 01-02 11:00 | [롯데 옮기면 프로야구 5개 팀이 돔 안방](https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432) |
+| 2 | 🆕 | 부사관 | 200+ | 01-02 10:50 | [하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈…](https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6) |
+| 3 | 🆕 | 비트코인 | 1000+ | 01-02 10:40 | [양자컴퓨터 대비 나선 블록체인…기존 지갑도 보호될까…](https://www.etoday.co.kr/news/view/2667466) |
+| 4 | 🆕 | 추경호 | 500+ | 01-02 10:40 | [[동정] 추경호 대구광역시장](https://www.gukjenews.com/news/articleView.html?idxno=3798920) |
+| 5 | 🆕 | 송미령 | 200+ | 01-02 10:40 | [[신년사] 송미령 농식품부 장관 "농정 대전환 성과…](https://www.yna.co.kr/view/AKR20261231082300030) |
+| 6 | 🆕 | 강원도민일보 | 500+ | 01-02 10:30 | [영하 14도에도 36만명 몰려…2027년 ‘정미년’…](https://news.jtbc.co.kr/article/NB12335886) |
+| 7 | 🆕 | 익산시 | 100+ | 01-02 10:30 | [익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사…](https://www.yna.co.kr/view/AKR20270101008900055) |
+| 8 | 🆕 | 박보영 | 10000+ | 01-02 10:20 | [박보영♥공명 열애설..2027년 첫 커플 "크리스마…](https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/) |
+| 9 | 🆕 | 밀워키 대 필라데피아 | 500+ | 01-02 10:20 | [76ers at Bucks: New Year's D…](https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27) |
+| 10 | 🆕 | 군수산업 | 100+ | 01-02 10:20 | [한국 vs 일본, ‘20조’ 방산 시장서 격돌?…나…](https://nownews.seoul.co.kr/news/newsView.php?id=20261228601020) |
 
 ## 🕒 2027-01-02 07:45:27
 | 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
@@ -267,17 +281,3 @@
 | 8 | 🆕 | แมนยู พบ ฟอเรสต์ | 200+ | 12-28 01:50 | [ดูบอลสด แมนยู พบ น็อตติ้งแฮม…](https://www.sanook.com/sport/1674897/) |
 | 9 | 🆕 | 알나스르 | 100+ | 12-28 01:20 | [AFC 챔피언스 리그 알 나스르 대 알 와슬 경기 …](https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo) |
 | 10 | 🆕 | 굴 | 200+ | 12-28 01:10 | [전남광주해수원, 굴 양식 다각화로 생산성 향상 가능…](https://www.thekorea.kr/news/580908) |
-
-## 🕒 2026-12-28 01:30:24
-| 순위 | 변동 | 검색어 | 대략적 검색량 | 시작 시각 | 관련 뉴스 |
-| :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | 🆕 | 알나스르 대 알와슬 | 500+ | 12-28 00:20 | [Why isn’t Cristiano Ronaldo …](https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6) |
-| 2 | 🆕 | coventry city vs chelsea | 100+ | 12-27 23:50 | [Gruev own goal helps Aston V…](https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/) |
-| 3 | 🆕 | 첼시 | 1000+ | 12-27 23:40 | [양민혁 철저히 외면하고 25년 만에 PL 승격하더니…](https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829) |
-| 4 | 🆕 | 제니 | 1000+ | 12-27 23:30 | [200억에 산 대사관 싹 밀었다…제니, 562평 빌…](https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257) |
-| 5 | 🆕 | india national cricket team vs sri lanka national cricket team | 1000+ | 12-27 23:30 | [Ball by Ball Commentary & Li…](https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/ball-by-ball-commentary) |
-| 6 | 🆕 | 원더독스 | 200+ | 12-27 23:00 | [7점 차에도 포기 없었다…김연경 원더독스 악착 수비…](https://www.jemin.com/news/articleView.html?idxno=855601) |
-| 7 | 🆕 | 천위페이 | 200+ | 12-27 22:50 | - |
-| 8 | 🆕 | 청담동 | 1000+ | 12-27 22:40 | [‘65억→33억’ 김태희·비 살던 청담동 집도 세 …](https://biz.heraldcorp.com/article/10980818) |
-| 9 | 🆕 | 김지영 | 100+ | 12-27 22:40 | ['여자농구 역사 썼다!' 사상 첫 자매 동반 올스타…](https://www.xportsnews.com/article/2232718) |
-| 10 | 🆕 | coventry vs chelsea | 1000+ | 12-27 22:30 | [Premier League LIVE: Coventr…](https://www.bbc.com/sport/football/live/cmzx919g7xz3t) |
